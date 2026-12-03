@@ -262,6 +262,7 @@ Explore open RISC-V implementations for hands-on learning.
 | **NEORV32** | MCU-class RISC-V soft-core CPU, customizable and extensible. | [GitHub](https://github.com/stnolting/neorv32) | 2024-11-01 |
 | **NERV** | Naive Educational RISC-V processor. | [GitHub](https://github.com/YosysHQ/nerv) | 2024-10-18 |
 | **NoX** | Small RISC-V (RV32I) core written in SystemVerilog. | [GitHub](https://github.com/aignacio/nox) | 2024-10-21 |
+| **OnionSoC** | RV32IM 5-stage MCU-class SoC in SystemVerilog with caches, MPU, priority interrupt controller, sleep modes, SIMD and DMA; 240 CoreMark at 71 MHz on Arty A7. | [GitHub](https://github.com/oniondas/onion-soc) | 2026-12-03 |
 | **Pequeno** | Pipelined in-order RISC-V CPU core compliant with RV32I. | [GitHub](https://github.com/iammituraj/pequeno_riscv) | 2023-12-20 |
 | **PicoRV32** | Size-optimized RISC-V CPU. | [GitHub](https://github.com/YosysHQ/picorv32) | 2024-10-18 |
 | **ReonV** | Modified LEON3 (SPARC V8) to RISC-V ISA, VHDL. | [GitHub](https://github.com/lcbcFoo/ReonV) | 2024-10-18 |
