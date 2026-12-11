@@ -98,7 +98,7 @@ For those with little or no knowledge of digital logic design. Consider starting
 | Resource  | Author(s) | Description  | Access | Date Added |
 |---|---|---|---|---|
 | **An Introduction to Assembly Programming with RISC-V** | Prof. Edson Borin | Teaches RISC-V assembly programming concepts. | [Webpage](https://www.ic.unicamp.br/~edson/riscv-book.html) | 2024-05-03 |
-| **Architecture 1005: RISC-V Assembly** | OpenSecurityTraining | Security-focused exploration of RISC-V ISAs and extensions. | [Course videos](https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+Arch1005_IntroRISCV+2024_v1/course/) | 2024-04-15 |
+| **Architecture 1005: RISC-V Assembly** | OpenSecurityTraining | Security-focused exploration of RISC-V ISAs and extensions. | [Course videos](https://apps.p.ost2.fyi/learning/course/course-v1:OpenSecurityTraining2+Arch1005_IntroRISCV+2024_v1/home) | 2024-04-15 |
 | **Basic Computer Architecture** | Smruti R. Sarangi | Computer architecture fundamentals. | [Website](https://www.cse.iitd.ac.in/~srsarangi/archbooksoft.html) | 2024-12-27 |
 | **Computer Architecture Basics** | CTU Prague – FEE (Pavel Piša) | Course covering computer architecture basics, including CPU design and speculative execution. | [Course videos](https://cw.fel.cvut.cz/wiki/courses/b35apo/en/lectures/start) | 2024-04-16 |
 | **Creating a RISC-V from scratch!** | Lucas Teske (Teske's Lab) | Learning livestream series focused on creating an RV32E that runs on FPGAs. | [YouTube (Portuguese)](https://www.youtube.com/playlist?list=PLEP_M2UAh9q52a-w3ZUEChEoG_ROeMa88) | 2024-10-18 |
@@ -112,12 +112,12 @@ For those with little or no knowledge of digital logic design. Consider starting
 | **LinuxFoundationX: Building a RISC-V CPU Core** | Steve Hoover | Free course on RISC-V microarchitecture design using open-source tools. | [edX course](https://www.edx.org/learn/design/the-linux-foundation-building-a-risc-v-cpu-core) | 2024-10-01 |
 | **MIT 6.191 Computation Structures** | MIT | MIT's introductory computer architecture course (formerly 6.004): digital logic, RISC-V assembly and processor design. | [Course site](https://6191.mit.edu/) | 2026-10-11 |
 | **Nand2Tetris** | Noam Nisan, Shimon Schocken | Build a computer from logic gates using a hardware simulator. | [Website](https://www.nand2tetris.org/) | 2024-10-01 |
-| **RISC-V Assembly Introduction (Portuguese)** | Gabriel G. de Brito | Basics of RISC-V IM architecture with the EGG emulator. | [Course videos](https://youtube.com/playlist?list=PLFe3Zrf4uj4vlRF21jK3vzfCuSSJ5I_uB) | 2024-06-04 |
-| **Step-by-step RISC-V Compiler Development** | Shao-Ce Sun | Practical guide to RISC-V C compiler development. | [Teaching resources](https://github.com/sunshaoce/rvcc-course) · [Course videos (Chinese)](https://www.bilibili.com/video/BV1gY4y1E7Ue) | 2024-03-20 |
-| **Step-by-step RISC-V OS Development** | Chen Wang | Practical guide for developing RISC-V operating systems. | [Teaching resources](https://github.com/plctlab/riscv-operating-system-mooc) · [Course videos (Chinese)](https://www.bilibili.com/video/BV1Q5411w7z5) | 2024-05-03 |
+| **RISC-V Assembly Introduction (Portuguese)** | Gabriel G. de Brito | Basics of RISC-V IM architecture with the EGG emulator. | [Course videos](https://www.youtube.com/playlist?list=PLFe3Zrf4uj4vlRF21jK3vzfCuSSJ5I_uB) | 2024-06-04 |
+| **Step-by-step RISC-V Compiler Development** | Shao-Ce Sun | Practical guide to RISC-V C compiler development. | [Teaching resources](https://github.com/sunshaoce/rvcc-course) · [Course videos (Chinese)](https://www.bilibili.com/video/BV1gY4y1E7Ue/) | 2024-03-20 |
+| **Step-by-step RISC-V OS Development** | Chen Wang | Practical guide for developing RISC-V operating systems. | [Teaching resources](https://github.com/plctlab/riscv-operating-system-mooc) · [Course videos (Chinese)](https://www.bilibili.com/video/BV1Q5411w7z5/) | 2024-05-03 |
 | **The RISC-V Reader: An Open Architecture Atlas** | David Patterson, Andrew Waterman | Introduction to the RISC-V instruction set. | [RISC-V Reader](http://www.riscbook.com/) | 2024-05-03 |
 | **Why Your Phone Is So Fast: The Sports Car vs. The Truck** | David Patterson | How do we keep making computers faster? | [Webpage](https://kids.frontiersin.org/articles/10.3389/frym.2025.1474522) | 2025-02-09 |
-| **Writing a RISC-V OS From Scratch** | Seiya Nuta | Write an OS for RISC-V in about 1,000 lines of code. | [Webpage](https://operating-system-in-1000-lines.vercel.app/en/) | 2025-07-27 |
+| **Writing a RISC-V OS From Scratch** | Seiya Nuta | Write an OS for RISC-V in about 1,000 lines of code. | [Webpage](https://operating-system-in-1000-lines.vercel.app/en) | 2025-07-27 |
 
 <sub>[↑ Back to top](#find-resources)</sub>
 
@@ -131,7 +131,7 @@ Advanced materials for learners familiar with digital logic and basic architectu
 <!-- Keep this sorted alphabetically =) -->
 | Resource  | Author(s) | Description | Access | Date Added |
 |---|---|---|---|---|
-| **Computer Architecture: A Quantitative Approach (6th Edition)** | David Patterson, John Hennessy | Advanced topics including ILP and GPU architectures, using RISC-V. | [Amazon](https://a.co/d/fuvp97D) | 2024-10-01 |
+| **Computer Architecture: A Quantitative Approach (6th Edition)** | David Patterson, John Hennessy | Advanced topics including ILP and GPU architectures, using RISC-V. | [Amazon](https://www.amazon.com/dp/0128119055) | 2024-10-01 |
 | **Computer Organization & Design (RISC-V Edition)** | David Patterson, John Hennessy | In-depth study of RISC-V ISA and processor implementation. | [Amazon](https://www.amazon.com/Computer-Organization-Design-RISC-V-Architecture/dp/0128203315) | 2024-10-01 |
 | **Guide to Computer Processor Architecture** | Bernard Goossens | Open-access book that builds RISC-V processors, from a simple pipeline to multicore, with high-level synthesis. | [Springer (open access)](https://link.springer.com/book/10.1007/978-3-031-18023-1) | 2026-10-11 |
 | **HaDes-V** | Tobias Scheipel | The Instruction Guide and code template (OER) for microcontroller design using the HaDes-V RISC-V-based processor. | [GitHub](https://github.com/tscheipel/HaDes-V/) · [Instruction Guide](https://repository.tugraz.at/oer/nytm4-grv34) | 2024-12-18 |
@@ -139,18 +139,18 @@ Advanced materials for learners familiar with digital logic and basic architectu
 | **Learn with SHAKTI** | Shakti – RISE Lab, IITM | Tutorials on RISC-V assembly programming using the RISC-V toolchain. | [Learn with Shakti](https://shakti.org.in/learn_with_shakti/intro.html) | 2023-12-21 |
 | **LinuxFoundationX: RISC-V Toolchain and Compiler Optimization Techniques** | Aditya Kumar | RISC-V toolchain internals and compiler optimizations. | [edX course](https://www.edx.org/learn/computer-programming/the-linux-foundation-risc-v-toolchain-and-compiler-optimization-techniques) | 2024-10-01 |
 | **MIT 6.1810: Operating System Engineering** | MIT PDOS | The standard operating systems course on RISC-V: read and extend xv6, a small Unix for RV64, through a series of labs. | [Course site](https://pdos.csail.mit.edu/6.1810/) · [xv6-riscv](https://github.com/mit-pdos/xv6-riscv) | 2026-10-11 |
-| **Porting Software to RISC-V (LFD114)** | Linux Foundation | Moving and optimizing software across instruction sets, operating systems and firmware onto RISC-V platforms. | [Course](https://training.linuxfoundation.org/training/porting-software-to-risc-v-lfd114) | 2026-10-11 |
+| **Porting Software to RISC-V (LFD114)** | Linux Foundation | Moving and optimizing software across instruction sets, operating systems and firmware onto RISC-V platforms. | [Course](https://training.linuxfoundation.org/training/porting-software-to-risc-v-lfd114/) | 2026-10-11 |
 | **rCore Tutorial** | rCore OS community | Build an operating system for RISC-V in Rust, step by step, from bare metal to processes and file systems. | [Book (Chinese)](https://rcore-os.cn/rCore-Tutorial-Book-v3/) · [GitHub](https://github.com/rcore-os/rCore-Tutorial-Book-v3) | 2026-10-11 |
 | **RISC-V Optimization Guide** | RISE Project | Actionable optimization recommendations for RISC-V software developers. | [GitLab](https://gitlab.com/riseproject/riscv-optimization-guide) | 2024-02-19 |
-| **RISC-V System-on-Chip Design** | David Harris, James Stine, Sarah Harris, Rose Thompson | Designing a complete, Linux-capable RISC-V SoC, using the open CORE-V Wally core as the worked example. | [Elsevier](https://shop.elsevier.com/books/risc-v-system-on-chip-design/harris/978-0-323-99498-9) · [CORE-V Wally](https://github.com/openhwgroup/cvw) | 2026-10-11 |
+| **RISC-V System-on-Chip Design** | David Harris, James Stine, Sarah Harris, Rose Thompson | Designing a complete, Linux-capable RISC-V SoC, using the open CORE-V Wally core as the worked example. | [Elsevier](https://shop.elsevier.com/books/risc-v-system-on-chip-design/harris/978-0-323-99498-9) · [CORE-V Wally](https://github.com/openhwfoundation/cvw) | 2026-10-11 |
 | **RISC-V Vector Primer** | Tran, Thang Minh and Miller, Paul and McLeod, Jonah | A structured, open technical primer explaining the RISC‑V Vector Extension, with examples, diagrams, and chapter‑based documentation. | [GitHub](https://github.com/simplex-micro/riscv-vector-primer) | 2026-02-07 |
 | **RV64GC Linker from Scratch in Go** | Yang Liu, PLCT Lab | Build an RV64GC linker from scratch in Go. | [GitHub](https://github.com/ksco/rvld) · [Course videos (Chinese)](https://space.bilibili.com/296494084/channel/collectiondetail?sid=857032) | 2024-04-24 |
-| **Step-by-step xv6-riscv Development** | Chen Wang | Follow-up to *Step-by-step RISC-V OS Development*: rebuild xv6-riscv from scratch, covering multitasking, processes and the file system. | [Teaching resources](https://github.com/unicornx/xv6-riscv-step-by-step) · [Course videos (Chinese): Part 1](https://www.bilibili.com/video/BV1tK576AEQ8), [Part 2](https://www.bilibili.com/video/BV1oRuy61ERc), [Part 3](https://www.bilibili.com/video/BV1NHyVzkE2g) | 2026-12-01 |
-| **RVfpga (Extended): Understanding Computer Architecture** | Sarah Harris, Daniel Chaver-Martinez | Updated RVfpga course with FPGA and simulation tools. | [RVfpga v3.0 downloads](https://university.imgtec.com/rvfpga-el2-v3-0-english-downloads-page/) | 2024-06-02 |
+| **Step-by-step xv6-riscv Development** | Chen Wang | Follow-up to *Step-by-step RISC-V OS Development*: rebuild xv6-riscv from scratch, covering multitasking, processes and the file system. | [Teaching resources](https://github.com/unicornx/xv6-riscv-step-by-step) · [Course videos (Chinese): Part 1](https://www.bilibili.com/video/BV1tK576AEQ8/), [Part 2](https://www.bilibili.com/video/BV1oRuy61ERc/), [Part 3](https://www.bilibili.com/video/BV1NHyVzkE2g/) | 2026-12-01 |
+| **RVfpga (Extended): Understanding Computer Architecture** | Sarah Harris, Daniel Chaver-Martinez | Updated RVfpga course with FPGA and simulation tools. | [RVfpga downloads](https://www.imaginationtech.com/teaching/) | 2024-06-02 |
 | **RVfpga: Computer Architecture with an Industrial RISC-V Core** | Sarah Harris, Daniel Chaver-Martinez | Hands-on learning with a commercial RISC-V SoC on FPGAs. | [edX course](https://www.edx.org/learn/computer-programming/the-linux-foundation-computer-architecture-with-an-industrial-risc-v-core) | 2024-10-01 |
 | **Teaching experiences with RVfpga** | ARTECS Group, Complutense University of Madrid | How RVfpga and the Ripes simulator were used in two UCM courses. | [GitHub](https://github.com/artecs-group/RVfpga-sim-addons) | 2024-10-18 |
 | **Tutorial: basic_RV32s** | [T410N](https://github.com/T410N) | A systematic microarchitectural roadmap for learning RISC-V processor design from scratch. | [basic_RV32s](https://github.com/RISC-KC/basic_rv32s) | 2024-07-25 |
-| **Tutorial: RISC-V Vector Extension Demystified** | Thang Tran | In-depth introduction to the RISC-V vector extension. | [YouTube](https://youtu.be/oTaOd8qr53U) | 2024-10-01 |
+| **Tutorial: RISC-V Vector Extension Demystified** | Thang Tran | In-depth introduction to the RISC-V vector extension. | [YouTube](https://www.youtube.com/watch?v=oTaOd8qr53U) | 2024-10-01 |
 
 <sub>[↑ Back to top](#find-resources)</sub>
 
@@ -198,13 +198,13 @@ Tools to enhance understanding or visualize the RISC-V ISA.
 | **QEMU** | QEMU project | Full-system and user-mode emulator; boots Linux and other OSes on emulated RISC-V machines. | [Documentation](https://www.qemu.org/docs/master/system/target-riscv.html) | 2026-10-11 |
 | **QtRvSim** | CTU Prague | RISC-V simulator with cache and pipeline visualization. | [GitHub](https://github.com/cvut/qtrvsim/) | 2023-12-20 |
 | **RARS** | Benjamin Landers | RISC-V Assembler and Runtime Simulator, an IDE for writing and stepping through assembly (RV32/RV64 IMFD). | [GitHub](https://github.com/TheThirdOne/rars) | 2026-10-11 |
-| **Renode** | Antmicro | Simulation framework for running unmodified embedded software on simulated RISC-V boards and SoCs. | [Website](https://renode.io/) | 2026-10-11 |
+| **Renode** | Antmicro | Simulation framework for running unmodified embedded software on simulated RISC-V boards and SoCs. | [Website](https://antmicro.com/platforms/renode/) | 2026-10-11 |
 | **Ripes** | Morten Borup Petersen | Graphical processor simulator and assembly editor that shows single-cycle and pipelined RISC-V datapaths and caches. | [GitHub](https://github.com/mortbopet/Ripes) | 2026-10-11 |
 | **Risco-5S** | Julio Nunes Avelar | RISC-V simulator with RV32IM, built during a few days off. | [GitHub](https://github.com/JN513/Risco-5S) | 2023-11-04 |
 | **RISC-V ALE** | Antonio Guimarães | RISC-V Assembly Learning Environment. | [Website](https://riscv-programming.org/ale/) | 2024-10-18 |
 | **RISC-V Instruction Encoder/Decoder** | LupLab | Online tool for encoding/decoding RISC-V instructions. | [Website](https://luplab.gitlab.io/rvcodecjs/) | 2023-12-20 |
 | **RVV Intrinsics Viewer** | dzaima | Documentation for RISC-V vector extension intrinsics. | [Website](https://dzaima.github.io/intrinsics-viewer/) | 2023-12-20 |
-| **Sliderule RV32GC Cheatsheet** | Simone Shawn Cazzaniga, Jayaraj J, Siyu Chen | Web-based RV32GC ISA interactive visualization, with encoding and decoding utilities. | [GitHub](https://github.com/magiwanders/riscv_sliderules_cheatsheets) | 2026-11-03 |
+| **Sliderule RV32GC Cheatsheet** | Simone Shawn Cazzaniga, Jayaraj J, Siyu Chen | Web-based RV32GC ISA interactive visualization, with encoding and decoding utilities. | [GitHub](https://github.com/magiwanders/isa_sliderule_cheatsheets) | 2026-11-03 |
 | **Spike** | RISC-V International | The reference RISC-V ISA simulator, used to check implementations and to try new extensions. | [GitHub](https://github.com/riscv-software-src/riscv-isa-sim) | 2026-10-11 |
 | **Venus** | Keyhan Vakil | Browser-based RISC-V simulator built for teaching; the version used in Berkeley CS61C. | [Website](https://venus.cs61c.org/) · [GitHub](https://github.com/kvakil/venus) | 2026-10-11 |
 | **WebRISC-V** | Roberto Giorgi, Gianfranco Mariotti | Web-based graphical simulation with pipeline visualization for RV32IM/RV64IM. | [GitHub](https://github.com/Mariotti94/WebRISC-V/) | 2025-08-14 |
@@ -223,7 +223,7 @@ Toolchains, operating systems and projects for building and running software on 
 |---|---|---|---|---|
 | **Debian RISC-V port** | Debian | Status, installation images and porting notes for Debian on riscv64. | [Wiki](https://wiki.debian.org/RISC-V) | 2026-10-11 |
 | **Fedora RISC-V** | Fedora | Fedora on RISC-V: images, supported boards and how to help. | [Wiki](https://fedoraproject.org/wiki/Architectures/RISC-V) | 2026-10-11 |
-| **FreeRTOS on RISC-V** | FreeRTOS | Running the FreeRTOS kernel on RISC-V microcontrollers. | [Documentation](https://www.freertos.org/Using-FreeRTOS-on-RISC-V.html) | 2026-10-11 |
+| **FreeRTOS on RISC-V** | FreeRTOS | Running the FreeRTOS kernel on RISC-V microcontrollers. | [Documentation](https://www.freertos.org/Using-FreeRTOS-on-RISC-V) | 2026-10-11 |
 | **LLVM RISC-V User Guide** | LLVM project | Which extensions and profiles Clang and LLVM support, and how to target them. | [Documentation](https://llvm.org/docs/RISCVUsage.html) | 2026-10-11 |
 | **Open Nexus OS** | Jenning Schäfer | A research OS in Rust for RV64 to study how a capability-based microkernel, userspace drivers and a desktop fit together; runs on QEMU virt, with early Banana Pi BPI-F3 support. | [GitHub](https://github.com/open-nexus-OS/open-nexus-OS) · [Website](https://open-nexus-os.io/) | 2026-10-15 |
 | **RISC-V GNU Toolchain** | RISC-V collaboration | Build GCC, binutils, glibc/newlib and GDB cross-compilers for RISC-V. | [GitHub](https://github.com/riscv-collab/riscv-gnu-toolchain) | 2026-10-11 |
@@ -247,9 +247,9 @@ Explore open RISC-V implementations for hands-on learning.
 | **AUK-V-Aethia** | AUK-V RV32I CPU. | [GitHub](https://github.com/veeYceeY/AUK-V-Aethia) | 2024-10-18 |
 | **BOOM** | Berkeley Out-of-Order Machine: a superscalar out-of-order RV64GC core in Chisel. | [GitHub](https://github.com/riscv-boom/riscv-boom) | 2026-10-11 |
 | **Chipyard** | Framework for building full RISC-V SoCs (Rocket, BOOM and accelerators) through simulation, FPGA and tape-out. | [GitHub](https://github.com/ucb-bar/chipyard) | 2026-10-11 |
-| **CORE-V Wally** | Configurable RV32/RV64 5-stage core in SystemVerilog that boots Linux; the companion to *RISC-V System-on-Chip Design*. | [GitHub](https://github.com/openhwgroup/cvw) | 2026-10-11 |
-| **CV32E40P** | In-order 4-stage RISC-V RV32IMFCXpulp CPU based on RI5CY (PULP-Platform). | [GitHub](https://github.com/openhwgroup/cv32e40p) | 2024-10-18 |
-| **CVA6** | CORE-V CVA6, an application-class 6-stage RISC-V CPU capable of booting Linux. | [GitHub](https://github.com/openhwgroup/cva6) | 2024-10-18 |
+| **CORE-V Wally** | Configurable RV32/RV64 5-stage core in SystemVerilog that boots Linux; the companion to *RISC-V System-on-Chip Design*. | [GitHub](https://github.com/openhwfoundation/cvw) | 2026-10-11 |
+| **CV32E40P** | In-order 4-stage RISC-V RV32IMFCXpulp CPU based on RI5CY (PULP-Platform). | [GitHub](https://github.com/openhwfoundation/cv32e40p) | 2024-10-18 |
+| **CVA6** | CORE-V CVA6, an application-class 6-stage RISC-V CPU capable of booting Linux. | [GitHub](https://github.com/openhwfoundation/cva6) | 2024-10-18 |
 | **DarkRISCV** | Small RV32-E/I soft-core CPU optimized for FPGAs. | [GitHub](https://github.com/darklife/darkriscv) | 2024-10-18 |
 | **Didactic-RISC-V** | Didactic RV32I Zmmul Zicsr implementation with 3-stage pipeline, in Logisim Evolution and SystemVerilog. | [GitHub](https://github.com/Diogo-Valadares/Didactic-RISC-V/) | 2026-03-24 |
 | **Entropic R32-P5** | 5-stage pipelined RV32I CPU in Verilog with dynamic branch prediction (64-entry BTB), verified with cocotb, taped out on SKY130 with OpenLane2 and synthesized for FPGA. | [GitHub](https://github.com/Entropify/Entropic_R32-P5_RISC-V) | 2026-10-11 |
@@ -271,7 +271,7 @@ Explore open RISC-V implementations for hands-on learning.
 | **Riscado-V** | Simple RISC-V (RV32I) implementation in Verilog. | [GitHub](https://github.com/zxmarcos/riscado-v) | 2024-10-18 |
 | **Risco-5** | Multi-cycle RISC-V processor with RV32I/E[M]. | [GitHub](https://github.com/JN513/Risco-5) | 2024-10-18 |
 | **RISCV-CPU** | 6-stage pipelined RV32IM+Zicsr+Zifencei processor in SystemVerilog on Xilinx Zynq-7020 FPGA, with branch prediction (BHT/BTB/RAS), hardware multiplier/divider, UART subsystem, and full hazard handling. 263.7 CoreMark / 91.0 DMIPS at 100 MHz. | [GitHub](https://github.com/gws8820/RISCV-CPU) | 2026-03-24 |
-| **RISC-V Steel** | RV32I + Zicsr + Machine mode. | [GitHub](https://github.com/riscv-steel/riscv-steel) | 2024-10-18 |
+| **RISC-V Steel** | RV32I + Zicsr + Machine mode (now maintained as RVX). | [GitHub](https://github.com/rafaelcalcada/rvx) | 2024-10-18 |
 | **Riskow** | Toy RV32-E from scratch during livestreams; runs on low-cost FPGAs. | [GitHub](https://github.com/racerxdl/riskow) | 2024-10-18 |
 | **Rocket Chip** | SoC generator for the in-order Rocket RV64 core, written in Chisel. | [GitHub](https://github.com/chipsalliance/rocket-chip) | 2026-10-11 |
 | **RPU** | Basic RISC-V CPU in VHDL. | [GitHub](https://github.com/Domipheus/RPU) | 2024-10-18 |
@@ -296,8 +296,8 @@ How to check that a core really implements RISC-V correctly.
 <!-- Keep this sorted alphabetically =) -->
 | Resource | Maintainer | Description | Access | Date Added |
 |---|---|---|---|---|
-| **CORE-V-VERIF** | OpenHW Foundation | Industrial UVM verification environments for the CORE-V cores. | [GitHub](https://github.com/openhwgroup/core-v-verif) | 2026-10-11 |
-| **RISC-V Architectural Tests** | RISC-V International | The official architectural tests that check an implementation against the specification. | [GitHub](https://github.com/riscv-non-isa/riscv-arch-test) | 2026-10-11 |
+| **CORE-V-VERIF** | OpenHW Foundation | Industrial UVM verification environments for the CORE-V cores. | [GitHub](https://github.com/openhwfoundation/core-v-verif) | 2026-10-11 |
+| **RISC-V Architectural Tests** | RISC-V International | The official architectural tests that check an implementation against the specification. | [GitHub](https://github.com/riscv/riscv-arch-test) | 2026-10-11 |
 | **RISCOF** | RISC-V International | Framework that runs the architectural tests on your core and compares the results with a reference model. | [GitHub](https://github.com/riscv-software-src/riscof) | 2026-10-11 |
 | **riscv-dv** | CHIPS Alliance | Random instruction generator for stress-testing RISC-V processors. | [GitHub](https://github.com/chipsalliance/riscv-dv) | 2026-10-11 |
 | **riscv-tests** | RISC-V International | Small self-checking unit tests per instruction, a good first test suite for a student core. | [GitHub](https://github.com/riscv-software-src/riscv-tests) | 2026-10-11 |
@@ -334,8 +334,8 @@ Following are no longer available:
 
 | Board or Dev Kit | Company | SoC | RISC-V Core | Frequency | Date Added |
 |---|---|---|---|---|---|
-| [**HiFive1**](https://www.sifive.com/boards/hifive1) | SiFive | FE310-G000 | 32-bit E31 | 256 MHz | 2024-10-31 |
-| [**HiFive1 Rev B**](https://www.sifive.com/boards/hifive1-rev-b) | SiFive | FE310-G002 | 32-bit E31 | 256 MHz | 2024-10-31 |
+| [**HiFive1**](https://www.sifive.com/development-platforms/hifive1) | SiFive | FE310-G000 | 32-bit E31 | 256 MHz | 2024-10-31 |
+| [**HiFive1 Rev B**](https://www.sifive.com/development-platforms/hifive1-rev-b) | SiFive | FE310-G002 | 32-bit E31 | 256 MHz | 2024-10-31 |
 
 <a id="64-bit-hardware"></a>
 #### 🔵 64-bit Hardware
@@ -352,8 +352,8 @@ Popular hardware with RV64 based processors.
 | [**DC Roma Laptop II**](https://deepcomputing.io/product/dc-roma-risc-v-laptop-ii/) | DeepComputing | SpacemiT K1 | Octa-core X60™ | 2024-10-31 |
 | [**DC Roma Mainboard I**](https://deepcomputing.io/product/dc-roma-risc-v-mainboard/) | DeepComputing | StarFive JH7110 | Quad-core | 2025-11-03 |
 | [**DC Roma Mainboard II (AI PC)**](https://deepcomputing.io/product/dc-roma-risc-v-ai-pc/) | DeepComputing | ESWIN EIC7702X | SiFive octa-core P550 | 2025-07-25 |
-| [**HiFive Premier P550**](https://www.sifive.com/boards/hifive-premier-p550) | SiFive | ESWIN EIC7700X | SiFive quad-core P550 | 2024-10-31 |
-| [**HiFive Unmatched**](https://www.sifive.com/boards/hifive-unmatched) | SiFive | SiFive U74-MC | 64-bit S7 | 2024-10-31 |
+| [**HiFive Premier P550**](https://www.sifive.com/development-platforms/hifive-premier-p550) | SiFive | ESWIN EIC7700X | SiFive quad-core P550 | 2024-10-31 |
+| [**HiFive Unmatched**](https://www.sifive.com/development-platforms/hifive-unmatched) | SiFive | SiFive U74-MC | 64-bit S7 | 2024-10-31 |
 | [**LicheeBook 4A**](https://wiki.sipeed.com/hardware/en/lichee/th1520/lbook4a/lbook4a.html) | Sipeed | TH1520 | Quad-core T-HEAD C910 | 2024-10-31 |
 | [**LicheePi 3A**](https://wiki.sipeed.com/hardware/en/lichee/K1/lpi3a/1_intro.html) | Sipeed | SpacemiT K1 | Octa-core X60 | 2024-10-31 |
 | [**LicheePi 4A**](https://wiki.sipeed.com/hardware/en/lichee/th1520/lpi4a/1_intro.html) | Sipeed | TH1520 | Quad-core T-HEAD C910 | 2024-10-31 |
@@ -393,10 +393,10 @@ Popular hardware with RV64 based processors.
 | **A RISC-V SystemC-TLM Simulator** | Màrius Montón | Introduction to modeling a RISC-V system using SystemC and Transaction-Level Modeling. | [arXiv](https://arxiv.org/abs/2010.10119) |
 | **A Survey on RISC-V Security: Hardware and Architecture** | Tao Lu | Survey of security research across RISC-V hardware and architecture. | [arXiv](https://arxiv.org/abs/2107.04175) |
 | **Croc: An End-to-End Open-Source Extensible RISC-V MCU Platform to Democratize Silicon** | Philippe Sauter et al. | A complete open-source RISC-V microcontroller platform and design flow, from RTL toward tapeout. | [arXiv](https://arxiv.org/abs/2502.05090) |
-| **Design of the RISC-V Instruction Set Architecture** | Andrew Waterman | PhD dissertation on the structure of the RISC-V ISA. | [PDF](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2016/EECS-2016-1.pdf) |
+| **Design of the RISC-V Instruction Set Architecture** | Andrew Waterman | PhD dissertation on the structure of the RISC-V ISA. | [PDF](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2016/Archive/EECS-2016-1.pdf) |
 | **Enabling Heterogeneous, Multicore SoC Research with RISC-V and ESP** | Joseph Zuckerman et al. | Hands-on platform for building heterogeneous multicore RISC-V systems-on-chip with ESP. | [arXiv](https://arxiv.org/abs/2206.01901) |
 | **FREESS: A Web-Based Educational Simulator for a RISC-V-Inspired Superscalar Processor** | Roberto Giorgi et al. | Browser-based simulator that teaches superscalar execution on a RISC-V-inspired processor. | [arXiv](https://arxiv.org/abs/2605.30377) |
-| **Is RISC-V the Future?** | Roddy Urquhart | Examination of RISC-V’s future potential. | [Article](https://semiengineering.com/is-risc-v-the-future) |
+| **Is RISC-V the Future?** | Roddy Urquhart | Examination of RISC-V’s future potential. | [Article](https://semiengineering.com/is-risc-v-the-future/) |
 | **Past, Present and Future of RISC-V** | Krste Asanović | Overview of RISC-V’s evolution. | [YouTube](https://www.youtube.com/watch?v=RrVRMFjYti0) |
 | **PERI: A Posit Enabled RISC-V Core** | Sugandha Tiwari et al. | Extends a RISC-V core with posit arithmetic; a good advanced ISA-extension study. | [arXiv](https://arxiv.org/abs/1908.01466) |
 | **Return-Oriented Programming in RISC-V** | Garrett Gu et al. | Security case study demonstrating return-oriented programming on RISC-V. | [arXiv](https://arxiv.org/abs/2007.14995) |
@@ -418,7 +418,7 @@ Popular hardware with RV64 based processors.
 |---|---|---|
 | **Academia and Training SIG** | RISC-V International's group for educators and students: course material, curricula and training. | [Mailing list](https://lists.riscv.org/g/sig-academia-training) |
 | **Ambassadors and Advocates** | Community members who teach, speak and help others get started with RISC-V. | [riscv.org](https://riscv.org/developers/ambassadors-advocates/) |
-| **Mailing lists** | Public RISC-V International lists, including technical groups and announcements. | [lists.riscv.org](https://lists.riscv.org/) |
+| **Mailing lists** | Public RISC-V International lists, including technical groups and announcements. | [lists.riscv.org](https://lists.riscv.org/g/main) |
 | **RISC-V International on YouTube** | Summit talks, webinars and technical presentations. | [YouTube](https://www.youtube.com/@RISCVInternational) |
 
 <sub>[↑ Back to top](#find-resources)</sub>

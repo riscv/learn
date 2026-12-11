@@ -19,3 +19,9 @@
 # cw.fel.cvut.cz (CTU Prague course wiki) answers non-browser clients with a
 # "Bot Check" page and HTTP 402; people confirm once and reach the course.
 ^https://cw\.fel\.cvut\.cz/
+
+# crowdsupply.com (Cloudflare) answers non-browser clients with a 403 challenge.
+^https://www\.crowdsupply\.com/
+
+# cse.iitd.ac.in serves an incomplete TLS chain; browsers complete it, lychee does not.
+^https://www\.cse\.iitd\.ac\.in/
