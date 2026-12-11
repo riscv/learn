@@ -494,7 +494,7 @@ mark { background: var(--gold-dim); color: inherit; border-radius: 3px; padding:
 .btn, .ctl--btn, .achip, .opt, .pill, .tab { white-space: nowrap; }
 .open > span { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 
-/* "Know a resource? Add it here": the one call to action in the top bar, orange in every theme
+/* "Add a new resource": the one call to action in the top bar, orange in every theme
    (text contrast 6.6:1 dark, 6.4:1 dusk, 5.2:1 light). */
 .btn--cta { background: var(--cta); border-color: var(--cta); color: var(--cta-ink); font-weight: 700; white-space: nowrap; }
 .btn--cta:hover { background: var(--cta-hover); border-color: var(--cta-hover); color: var(--cta-ink); }
