@@ -4,6 +4,9 @@
 
 :root,
 :root[data-theme='dark'] {
+  --cta: #ff7a45;
+  --cta-hover: #ff8f61;
+  --cta-ink: #1b1b27;
   --bg: #14141e;
   --bg-2: #0f0f19;
   --surface: #1b1b27;
@@ -34,6 +37,9 @@
   color-scheme: dark;
 }
 :root[data-theme='dusk'] {
+  --cta: #f58a55;
+  --cta-hover: #f79d6e;
+  --cta-ink: #20242e;
   /* The ISA Explorer's "Dusk": the dark theme lifted to a slate ground with
      softer, warmer text for long reading. Values copied from its index.css. */
   --bg: #262b36;
@@ -65,6 +71,9 @@
   color-scheme: dark;
 }
 :root[data-theme='light'] {
+  --cta: #c2410c;
+  --cta-hover: #a8380a;
+  --cta-ink: #ffffff;
   --bg: #f7f5fb;
   --bg-2: #efecf6;
   --surface: #ffffff;
@@ -484,3 +493,9 @@ mark { background: var(--gold-dim); color: inherit; border-radius: 3px; padding:
 .cbtn { flex: none; }
 .btn, .ctl--btn, .achip, .opt, .pill, .tab { white-space: nowrap; }
 .open > span { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+
+/* "Add a resource": the one call to action in the top bar, orange in every theme
+   (text contrast 6.6:1 dark, 6.4:1 dusk, 5.2:1 light). */
+.btn--cta { background: var(--cta); border-color: var(--cta); color: var(--cta-ink); font-weight: 700; white-space: nowrap; }
+.btn--cta:hover { background: var(--cta-hover); border-color: var(--cta-hover); color: var(--cta-ink); }
+.btn--cta:focus-visible { outline: 2px solid var(--cta); outline-offset: 2px; }
