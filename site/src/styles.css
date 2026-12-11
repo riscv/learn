@@ -205,7 +205,7 @@ button { font: inherit; color: inherit; }
 .block__head--row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .resultline { font: 500 13px 'JetBrains Mono', monospace; color: var(--text-3); }
 
-.starthere { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.starthere { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .sh {
   display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: 14px; text-decoration: none;
   background: linear-gradient(160deg, var(--surface-2), var(--surface)); border: 1px solid var(--border);
