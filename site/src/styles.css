@@ -122,6 +122,11 @@ button { font: inherit; color: inherit; }
 .muted { color: var(--text-2); }
 .small { font-size: 13px; }
 .gold { color: var(--gold-2); }
+/* The hero title and the "Learn" wordmark wear California Gold (#FDB515), the
+   RISC-V brand gold, in Dark and Dusk. Light keeps its deeper gold, since
+   #FDB515 on a pale ground is about 1.7:1. */
+:root[data-theme='dark'] .gold, :root[data-theme='dusk'] .gold,
+:root[data-theme='dark'] .brand__name, :root[data-theme='dusk'] .brand__name { color: #fdb515; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 12px; top: 12px; z-index: 100; background: var(--surface); padding: 8px 12px; border-radius: 8px; }
 [hidden] { display: none !important; }
