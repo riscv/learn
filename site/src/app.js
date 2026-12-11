@@ -596,9 +596,21 @@
       render();
     }
   });
-  $('#themeBtn').addEventListener('click', () => {
-    const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  // Same three themes and order as the ISA Explorer.
+  const THEMES = ['dark', 'dusk', 'light'];
+  const THEME_LABEL = { dark: 'Dark', dusk: 'Dusk', light: 'Light' };
+  const themeBtn = $('#themeBtn');
+  const labelTheme = (t) => {
+    themeBtn.title = `Theme: ${THEME_LABEL[t]}`;
+    themeBtn.setAttribute('aria-label', `Theme: ${THEME_LABEL[t]}. Switch theme`);
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', getComputedStyle(document.documentElement).getPropertyValue('--bg').trim());
+  };
+  labelTheme(document.documentElement.getAttribute('data-theme'));
+  themeBtn.addEventListener('click', () => {
+    const cur = document.documentElement.getAttribute('data-theme');
+    const next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
     document.documentElement.setAttribute('data-theme', next);
+    labelTheme(next);
     try {
       localStorage.setItem('riscv-learn-theme', next);
     } catch (e) {}

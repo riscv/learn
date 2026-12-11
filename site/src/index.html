@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="dusk">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -13,8 +13,7 @@
   <meta property="og:url" content="{{SITE_URL}}">
   <meta property="og:image" content="{{SITE_URL}}og.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#14141e" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f7f5fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#262b36">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 170'%3E%3Cpath fill='%23F4B01B' d='M91.6,58.2c0,22.9-13.9,43.7-40.9,48.6l38.1,45.1l3.4-4.8L161,49.9V9H49.3C77.7,11.7,91.6,35.3,91.6,58.2z'/%3E%3Cpath fill='%232C356D' d='M13.2,85.9h26.4C59,85.9,68.7,72,68.7,58.2c0-13.9-9.7-27.1-29.1-27.1H3.5v135.3h67.3L13.2,97.1V85.9z M111,159.5l50.6-70.8v77.7H106L111,159.5z'/%3E%3C/svg%3E">
   <link rel="alternate" type="application/json" href="resources.json" title="All resources (JSON)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,8 +24,9 @@
     // Theme before first paint, so a light-mode visitor never sees a dark flash.
     (function () {
       try {
+        // Dusk is the default, as in the ISA Explorer; a saved choice wins.
         var t = localStorage.getItem('riscv-learn-theme');
-        if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        if (['dark', 'dusk', 'light'].indexOf(t) < 0) t = 'dusk';
         document.documentElement.setAttribute('data-theme', t);
       } catch (e) {}
     })();
@@ -42,7 +42,7 @@
     data-project-name="Learn RISC-V"
     data-project-color="#2C356D"
     data-project-logo="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2072%2072%22%3E%3Crect%20width%3D%2272%22%20height%3D%2272%22%20rx%3D%2216%22%20fill%3D%22%230E3061%22%2F%3E%3Cg%20transform%3D%22translate%288%2012%29%22%3E%3Cg%20fill%3D%22%23ffffff%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.2%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%221%22%20y%3D%2217%22%20width%3D%2241%22%20height%3D%2225%22%20rx%3D%2210%22%2F%3E%3Cpath%20d%3D%22M3.5%2035%201.2%2046.8%2013%2041Z%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%230E3061%22%3E%3Ccircle%20cx%3D%2211.5%22%20cy%3D%2229.5%22%20r%3D%223.3%22%2F%3E%3Ccircle%20cx%3D%2221.5%22%20cy%3D%2229.5%22%20r%3D%223.3%22%2F%3E%3Ccircle%20cx%3D%2231.5%22%20cy%3D%2229.5%22%20r%3D%223.3%22%2F%3E%3C%2Fg%3E%3Cpath%20fill%3D%22%23F68728%22%20d%3D%22M39.6%200.5Q41.36%207.54%2048.4%209.3Q41.36%2011.06%2039.6%2018.1Q37.84%2011.06%2030.8%209.3Q37.84%207.54%2039.6%200.5ZM49.9%2012.7Q51.08%2017.42%2055.8%2018.6Q51.08%2019.78%2049.9%2024.5Q48.72%2019.78%2044%2018.6Q48.72%2017.42%2049.9%2012.7Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
-    data-color-scheme-selector="[data-theme='dark']"
+    data-color-scheme-selector="[data-theme='dark'], [data-theme='dusk']"
     data-user-analytics-fingerprint-enabled="false"
     data-button-hide="true"
     data-modal-z-index="10050"
@@ -69,9 +69,10 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z"/></svg>
           <span class="badge" id="starsCount" hidden>0</span>
         </button>
-        <button class="iconbtn" id="themeBtn" type="button" aria-label="Switch light or dark theme" title="Theme">
+        <button class="iconbtn" id="themeBtn" type="button" aria-label="Theme: Dusk. Switch theme" title="Theme: Dusk">
           <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
           <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <svg class="i-dusk" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 15a5 5 0 0 1 10 0"/><path d="M2 19h20M12 4v3M4.6 8.6l1.8 1.8M19.4 8.6l-1.8 1.8M5 22h14"/></svg>
         </button>
         <a class="btn btn--ghost btn--sm hide-sm" href="https://github.com/riscv/learn#making-contributions" target="_blank" rel="noopener">Add a resource</a>
       </div>

@@ -33,6 +33,37 @@
     radial-gradient(900px 380px at 90% 0%, rgba(245, 197, 66, 0.12), transparent 60%);
   color-scheme: dark;
 }
+:root[data-theme='dusk'] {
+  /* The ISA Explorer's "Dusk": the dark theme lifted to a slate ground with
+     softer, warmer text for long reading. Values copied from its index.css. */
+  --bg: #262b36;
+  --bg-2: #20242e;
+  --surface: #2d3340;
+  --surface-2: #343b4a;
+  --border: #3f4758;
+  --border-2: #4b5468;
+  --text: #ece6da;
+  --text-2: #c8c2b6;
+  --text-3: #b2ada3;
+  --gold: #ecc55e;
+  --gold-2: #f2bb4e;
+  --gold-dim: rgba(236, 197, 94, 0.14);
+  --gold-edge: rgba(236, 197, 94, 0.5);
+  --violet: #aea2f6;
+  --teal: #74d6c9;
+  --blue: #90bcf2;
+  --pink: #eea2ca;
+  --green: #7dd5ac;
+  --beginner: #7dd5ac;
+  --intermediate: #90bcf2;
+  --tint: rgba(255, 255, 255, 0.04);
+  --tint-2: rgba(255, 255, 255, 0.08);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  --logo-ink: #f3eee4;
+  --logo-mark: #f4b01b;
+  --hero-glow: radial-gradient(1200px 400px at 20% -10%, rgba(174, 162, 246, 0.12), transparent 60%);
+  color-scheme: dark;
+}
 :root[data-theme='light'] {
   --bg: #f7f5fb;
   --bg-2: #efecf6;
@@ -116,7 +147,8 @@ button { font: inherit; color: inherit; }
   position: absolute; top: -6px; right: -6px; min-width: 18px; height: 18px; padding: 0 5px;
   border-radius: 9px; background: var(--gold-2); color: #14141e; font: 700 11px/18px 'Inter', sans-serif; text-align: center;
 }
-:root[data-theme='dark'] .i-moon, :root[data-theme='light'] .i-sun { display: none; }
+.i-sun, .i-moon, .i-dusk { display: none; }
+:root[data-theme='dark'] .i-moon, :root[data-theme='dusk'] .i-dusk, :root[data-theme='light'] .i-sun { display: block; }
 
 /* ---- Buttons ----------------------------------------------------------- */
 .btn {
