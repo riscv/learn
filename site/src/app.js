@@ -245,7 +245,11 @@
     $('#stats').innerHTML =
       `<span><b>${R.length}</b> resources</span><span><b>${counts.sections}</b> categories</span><span><b>${counts.paths}</b> learning paths</span>` +
       (stampDate ? `<span>links checked <b>${stampDate[0]}</b></span>` : '');
-    $('#stamp').textContent = DATA.stamp ? `${DATA.stamp}. Page built ${DATA.generated}.` : `Page built ${DATA.generated}.`;
+    {
+      // The README stamp reads "Links last verified: DATE — OK: n, ...": keep it, minus the em dash.
+      const st = (DATA.stamp || '').replace(/\s*\u2014\s*/g, ' · ');
+      $('#stamp').textContent = (st ? `${st} · ` : '') + `Page built ${DATA.generated}`;
+    }
 
     $('#freshList').innerHTML = R.filter((r) => r.added)
       .sort((a, b) => b.added.localeCompare(a.added) || a.name.localeCompare(b.name))

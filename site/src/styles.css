@@ -404,10 +404,15 @@ mark { background: var(--gold-dim); color: inherit; border-radius: 3px; padding:
 
 /* ---- Footer ------------------------------------------------------------ */
 .footer { border-top: 1px solid var(--border); background: var(--bg-2); padding: 28px 0 40px; }
-.footer__in { display: grid; grid-template-columns: 1fr auto; gap: 8px 24px; }
+.footer__in { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; }
+.footer__brand { display: inline-flex; margin-bottom: 10px; }
+.footer__logo { height: 30px; width: auto; }
+.footer__about { max-width: 640px; }
+.footer__links { justify-content: center; margin: 6px 0 4px; }
+.footer__legal { max-width: 720px; margin-top: 8px !important; }
 .footer p { margin: 4px 0; }
 .footer__links { display: flex; gap: 14px; flex-wrap: wrap; align-items: start; }
-.footer__legal { grid-column: 1 / -1; }
+
 
 /* ---- Responsive -------------------------------------------------------- */
 @media (max-width: 1024px) {
@@ -426,7 +431,7 @@ mark { background: var(--gold-dim); color: inherit; border-radius: 3px; padding:
   .starthere { grid-template-columns: 1fr; }
   .grid { grid-template-columns: 1fr; }
   .card { min-height: 0; }
-  .footer__in { grid-template-columns: 1fr; }
+  
   .drawer { width: 100vw; margin: auto 0 0 0; height: 92dvh; border-left: 0; border-top: 1px solid var(--border-2); border-radius: 18px 18px 0 0; }
   @keyframes slidein { from { transform: translateY(40px); opacity: 0; } }
 }
