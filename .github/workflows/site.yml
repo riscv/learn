@@ -24,6 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # full history: rows without a Date Added column use the date they first appeared
       - uses: actions/setup-node@v7
         with:
           node-version: 22

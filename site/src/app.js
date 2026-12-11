@@ -154,13 +154,14 @@
     return `<article class="card${starred ? ' is-starred' : ''}" data-id="${esc(r.id)}">
       <div class="card__meta"><span>${sec.icon} ${esc(sec.label)}</span>${lvlBadge(r)}</div>
       <h3 class="card__title"><button type="button" data-open="${esc(r.id)}">${hl(r.name)}</button></h3>
-      ${r.author ? `<div class="card__by">${hl(r.author)}</div>` : ''}
+      ${r.author || r.added ? `<div class="card__by">${r.author ? hl(r.author) : ''}${r.author && r.added ? ' · ' : ''}${r.added ? `<time class="card__date" datetime="${esc(r.added)}">Added ${esc(r.added)}</time>` : ''}</div>` : ''}
       <p class="card__desc">${hl(descOf(r))}</p>
       <div class="card__tags">${r.tags.slice(0, 4).map((t) => `<span class="mini">${esc(t)}</span>`).join('')}</div>
       <div class="card__foot">
-        ${main ? `<a class="open" href="${esc(main.url)}" target="_blank" rel="noopener" data-track="open">${esc(main.label.length > 18 ? 'Open' : main.label)} ${I.ext}</a>` : ''}
-        <span class="kinds">${r.links.length > 1 ? `+${r.links.length - 1} link${r.links.length > 2 ? 's' : ''}` : ''}</span>
+        ${main ? `<a class="open" href="${esc(main.url)}" target="_blank" rel="noopener" data-track="open"><span>${esc(main.label.length > 16 ? 'Open' : main.label)}</span>${I.ext}</a>` : ''}
+        ${r.links.length > 1 ? `<span class="kinds" title="${r.links.length - 1} more link${r.links.length > 2 ? 's' : ''} in the details">+${r.links.length - 1}</span>` : ''}
         <span class="spacer"></span>
+
         <button type="button" class="cbtn" data-share="${esc(r.id)}" aria-label="Share ${esc(r.name)}" title="Share">${I.share}</button>
         <button type="button" class="cbtn cbtn--star" data-star="${esc(r.id)}" aria-pressed="${starred}" aria-label="${starred ? 'Unstar' : 'Star'} ${esc(r.name)}" title="Star">${I.star}</button>
       </div>

@@ -11,6 +11,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, copyFileSync, existsSyn
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { parseReadme, linkPathSteps, SECTIONS, SECTION_ORDER } from './lib/parse.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -37,6 +38,19 @@ const sourceHash = (r) =>
     .digest('hex')
     .slice(0, 16);
 let withSummary = 0;
+// Rows in tables without a "Date Added" column get the date the row first
+// appeared in README.md's git history (needs a full clone; skipped otherwise).
+const firstSeen = (needle) => {
+  try {
+    const out = execFileSync('git', ['log', '--reverse', '--format=%as', `-S${needle}`, '--', 'README.md'], { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+    return out.split('\n')[0] || null;
+  } catch {
+    return null;
+  }
+};
+for (const r of data.resources) {
+  if (!r.added) r.added = firstSeen(r.links[0]?.url || r.name) || firstSeen(r.name);
+}
 for (const r of data.resources) {
   r.hash = sourceHash(r);
   const s = summaries.items?.[r.id];

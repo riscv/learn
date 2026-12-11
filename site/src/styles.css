@@ -473,3 +473,14 @@ mark { background: var(--gold-dim); color: inherit; border-radius: 3px; padding:
 .card__meta > span:first-child { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .card__meta > * { flex: none; }
 .card__meta > span:first-child { flex: 0 1 auto; }
+
+/* Card: added date at the right of the meta line; buttons never wrap. */
+.card__date { white-space: nowrap; color: var(--text-3); }
+.card__foot { flex-wrap: nowrap; min-width: 0; }
+.open { white-space: nowrap; min-width: 0; max-width: 100%; overflow: hidden; flex: 0 1 auto; }
+.open > span, .open { text-overflow: ellipsis; }
+.open svg { flex: none; }
+.kinds { white-space: nowrap; flex: none; }
+.cbtn { flex: none; }
+.btn, .ctl--btn, .achip, .opt, .pill, .tab { white-space: nowrap; }
+.open > span { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
