@@ -1,0 +1,109 @@
+{
+ "items": {
+  "32-bit-risc-v-cpu-core-on-logisim": {
+   "hash": "db900cd22a172eda",
+   "text": "Beginner-friendly walkthrough of building a 32-bit RISC-V CPU core in Logisim."
+  },
+  "an-educational-risc-v-based-16-bit-processor": {
+   "hash": "5fac6980ea2755ec",
+   "text": "Peer-reviewed paper on a simplified 16-bit RISC-V-based processor built for teaching."
+  },
+  "chipyard": {
+   "hash": "9e07259cd76942e6",
+   "text": "Framework for building full RISC-V SoCs (Rocket, BOOM, accelerators) from simulation to tape-out."
+  },
+  "core-v-wally": {
+   "hash": "1563b4314475a81a",
+   "text": "Configurable RV32/RV64 5-stage SystemVerilog core that boots Linux."
+  },
+  "cs61c-great-ideas-in-computer-architecture": {
+   "hash": "6f7717754022892e",
+   "text": "C, RISC-V assembly, datapaths, caches and parallelism, with public lectures, labs and projects."
+  },
+  "didactic-risc-v": {
+   "hash": "6eb8c504b50df0aa",
+   "text": "Didactic RV32I 3-stage pipeline in Logisim Evolution and SystemVerilog."
+  },
+  "elf-psabi": {
+   "hash": "caaeaa4645d2531d",
+   "text": "Calling convention, register usage, data layout and ELF: what compilers and linkers agree on."
+  },
+  "entropic-r32-p5": {
+   "hash": "639672d17607ac73",
+   "text": "5-stage pipelined RV32I CPU in Verilog with branch prediction, taped out on SKY130."
+  },
+  "foundations-of-risc-v-assembly-programming-lfd117x": {
+   "hash": "062b27710df74fa4",
+   "text": "Free self-paced course: registers, instructions, calling conventions and the toolchain."
+  },
+  "guide-to-computer-processor-architecture": {
+   "hash": "144fc90474804fdf",
+   "text": "Open-access book that builds RISC-V processors, from a simple pipeline to multicore."
+  },
+  "hades-v": {
+   "hash": "d4abbb122fcb9da6",
+   "text": "Instruction guide and code template (OER) for microcontroller design with HaDes-V."
+  },
+  "mit-6-1810-operating-system-engineering": {
+   "hash": "cf59308d163a82c0",
+   "text": "The standard OS course on RISC-V: read and extend xv6, a small Unix for RV64, in labs."
+  },
+  "mit-6-191-computation-structures": {
+   "hash": "6dcb9446c826668a",
+   "text": "MIT's intro computer architecture course: digital logic, RISC-V assembly, processor design."
+  },
+  "onionsoc": {
+   "hash": "f804df1fe744da49",
+   "text": "RV32IM 5-stage MCU-class SoC in SystemVerilog with caches, MPU, interrupts, SIMD and DMA."
+  },
+  "open-nexus-os": {
+   "hash": "fbc5afa707f0a7b2",
+   "text": "Research OS in Rust for RV64: a capability-based microkernel with userspace drivers."
+  },
+  "porting-software-to-risc-v-lfd114": {
+   "hash": "7e43d7aa4ad458da",
+   "text": "Moving and optimizing software, operating systems and firmware onto RISC-V platforms."
+  },
+  "rars": {
+   "hash": "14045ada05e5d018",
+   "text": "RISC-V assembler and runtime simulator: an IDE for writing and stepping through assembly."
+  },
+  "rcore-tutorial": {
+   "hash": "24b4e7f8329565fd",
+   "text": "Build a RISC-V operating system in Rust, from bare metal to processes and file systems."
+  },
+  "ripes": {
+   "hash": "783c2a222cbe5d8d",
+   "text": "Graphical simulator and assembly editor showing single-cycle and pipelined datapaths and caches."
+  },
+  "risc-v-system-on-chip-design": {
+   "hash": "c0509ccdb4833ea2",
+   "text": "Designing a Linux-capable RISC-V SoC, with the open CORE-V Wally core as the example."
+  },
+  "risc-v-vector-primer": {
+   "hash": "63e63e58e5f92e4b",
+   "text": "An open, chapter-based primer on the RISC-V Vector Extension, with examples and diagrams."
+  },
+  "riscof": {
+   "hash": "4f11e4b250c9cb25",
+   "text": "Runs the architectural tests on your core and compares results with a reference model."
+  },
+  "riscv-cpu": {
+   "hash": "62ecd88aa601c7c6",
+   "text": "6-stage pipelined RV32IM processor in SystemVerilog on a Zynq-7020 FPGA, with branch prediction."
+  },
+  "step-by-step-xv6-riscv-development": {
+   "hash": "dad8d7c2c8744f28",
+   "text": "Rebuild xv6-riscv from scratch: multitasking, processes and the file system."
+  },
+  "vestarv": {
+   "hash": "76e9a9cdfef84731",
+   "text": "RV32IMACZb* mixed-signal MCU SoC for ASIC and FPGA, silicon-verified as the Myshkin ASIC."
+  },
+  "x264-sad-optimization-with-risc-v-vector": {
+   "hash": "0dc47241b500ae46",
+   "text": "Optimizing x264's SAD function with RISC-V Vector 1.0, up to 4x faster than scalar C."
+  }
+ },
+ "note": "Short card text for README descriptions longer than 100 characters. The full description shows in the details panel. Kept only while its hash matches the row."
+}

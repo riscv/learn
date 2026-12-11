@@ -1,0 +1,1151 @@
+{
+ "items": {
+  "32-bit-risc-v-cpu-core-on-logisim": {
+   "date": "2026-12-11",
+   "hash": "db900cd22a172eda",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Walks through building a 32-bit RISC-V CPU core in the Logisim digital-logic simulator, in a beginner-friendly way."
+  },
+  "a-risc-v-systemc-tlm-simulator": {
+   "date": "2026-12-11",
+   "hash": "7b9f01d64582070d",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Introduces modeling a RISC-V system using SystemC and Transaction-Level Modeling."
+  },
+  "a-survey-on-risc-v-security-hardware-and-architecture": {
+   "date": "2026-12-11",
+   "hash": "0bc9ea8d8595fb8c",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Surveys security research across RISC-V hardware and architecture, giving an overview of the topics studied."
+  },
+  "academia-and-training-sig": {
+   "date": "2026-12-11",
+   "hash": "283184fb33d173e3",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Points you to RISC-V International's group for educators and students, where you can find course material, curricula and training, and follow its mailing list."
+  },
+  "advanced-interrupt-architecture-aia": {
+   "date": "2026-12-11",
+   "hash": "ace2a5d956c30674",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Defines interrupt controllers (APLIC, IMSIC) and message-signaled interrupts for RISC-V systems, useful when you need to understand how interrupts reach harts."
+  },
+  "ambassadors-and-advocates": {
+   "date": "2026-12-11",
+   "hash": "4f940428bd9f83d3",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Introduces community members who teach, speak and help others get started with RISC-V, so you know who to approach."
+  },
+  "an-educational-risc-v-based-16-bit-processor": {
+   "date": "2026-12-11",
+   "hash": "5fac6980ea2755ec",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Describes a simplified 16-bit processor based on RISC-V (derived from RV32E, with a reduced instruction set), designed as a teaching platform for computer architecture and digital design."
+  },
+  "an-introduction-to-assembly-programming-with-risc-v": {
+   "date": "2026-12-11",
+   "hash": "f2d0fffe6f5c55d2",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Teaches the core concepts of RISC-V assembly programming, giving beginners a starting point for reading and writing assembly code."
+  },
+  "architecture-1005-risc-v-assembly": {
+   "date": "2026-12-11",
+   "hash": "fe560dd04d0f6e27",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Explores RISC-V ISAs and extensions with a security focus, through course videos aimed at beginners learning RISC-V assembly."
+  },
+  "asm-editor": {
+   "date": "2026-12-11",
+   "hash": "f641da14a325afee",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you write, run, debug and learn RISC-V (64 and 32) assembly in a browser IDE, viewing registers and memory and stepping through or undoing execution."
+  },
+  "assembly-programmer-s-manual": {
+   "date": "2026-12-11",
+   "hash": "440531f2427d6bcc",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Looks up assembler syntax, directives, pseudo-instructions and relocations when writing RISC-V assembly."
+  },
+  "auk-v-aethia": {
+   "date": "2026-12-11",
+   "hash": "6206388bb844f4e8",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Provides an RV32I CPU design whose source you can read to see a small RISC-V core implementation."
+  },
+  "banana-pi-f3": {
+   "date": "2026-12-11",
+   "hash": "bd82956fd385d445",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you run and develop on a 64-bit RISC-V single board with the SpacemiT K1 SoC, which has eight X60 cores. Banana Pi docs introduce the board."
+  },
+  "basic-computer-architecture": {
+   "date": "2026-12-11",
+   "hash": "3f1549ce9607e385",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Covers the fundamentals of computer architecture, giving beginners the background needed before studying RISC-V in detail."
+  },
+  "beaglev-ahead": {
+   "date": "2026-12-11",
+   "hash": "f7dd0d5f5d2958d5",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you work with an open-source 64-bit RISC-V single board computer using the TH1520 SoC with four T-HEAD Xuantie C910 cores and BeagleBone Black cape headers."
+  },
+  "beaglev-fire": {
+   "date": "2026-12-11",
+   "hash": "1854d08db0301738",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you explore a Linux-capable board that combines an FPGA and RISC-V CPU cores (four RV64GC and one RV64IMAC) on a Microchip PolarFire SoC, with BeagleBone cape headers, SYZYGY and M.2 connectors."
+  },
+  "boom": {
+   "date": "2026-12-11",
+   "hash": "2ed194a01cb56848",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows how a superscalar out-of-order RV64GC core is built in Chisel, from the Berkeley Out-of-Order Machine."
+  },
+  "boot-and-runtime-services-brs": {
+   "date": "2026-12-11",
+   "hash": "02ca4a20729e6e20",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lists the firmware requirements (UEFI, ACPI, SBI) for booting standard operating systems on RISC-V."
+  },
+  "c-api": {
+   "date": "2026-12-11",
+   "hash": "b1d162e307329e5a",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lists the preprocessor macros, function attributes and builtins that C compilers provide for RISC-V."
+  },
+  "ch32v003-devkit": {
+   "date": "2026-12-11",
+   "hash": "2a7df2aeae0f2a85",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you try a 32-bit RISC-V microcontroller board built on the CH32V003 SoC, with a single-core QingKe V2A running at 48 MHz."
+  },
+  "chipyard": {
+   "date": "2026-12-11",
+   "hash": "9e07259cd76942e6",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you build full RISC-V SoCs from Rocket, BOOM and accelerators, taking them through simulation, FPGA and tape-out."
+  },
+  "compiler-explorer": {
+   "date": "2026-12-11",
+   "hash": "25bea685ddbc92bb",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you see the assembly that GCC and LLVM generate for RV64 from your source code, in an interactive online tool."
+  },
+  "computer-architecture-a-quantitative-approach-6th-edition": {
+   "date": "2026-12-11",
+   "hash": "4cd4d35c3e43c7f8",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Covers advanced architecture topics such as instruction-level parallelism and GPU architectures, using RISC-V in the examples."
+  },
+  "computer-architecture-basics": {
+   "date": "2026-12-11",
+   "hash": "a178e9f332a5fcc5",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Covers computer architecture basics, including CPU design and speculative execution, as a beginner-level course."
+  },
+  "computer-organization-and-design-risc-v-edition": {
+   "date": "2026-12-11",
+   "hash": "78019bf0f410cc6d",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Studies the RISC-V ISA and processor implementation in depth, and the hardware software interface between programs and the machine."
+  },
+  "core-v-verif": {
+   "date": "2026-12-11",
+   "hash": "8be168f5786d1c2d",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Covers the industrial UVM verification environments used for the CORE-V cores, showing how RISC-V cores are verified."
+  },
+  "core-v-wally": {
+   "date": "2026-12-11",
+   "hash": "1563b4314475a81a",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a configurable RV32/RV64 5-stage core in SystemVerilog that boots Linux, as the companion to the textbook RISC-V System-on-Chip Design."
+  },
+  "creating-a-risc-v-from-scratch": {
+   "date": "2026-12-11",
+   "hash": "c929d4fd1f6141e8",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Follows a livestream series that builds an RV32E core step by step and runs it on FPGAs, so you see a CPU taking shape from the ground up."
+  },
+  "creator": {
+   "date": "2026-12-11",
+   "hash": "db3cc11c0ebc5e10",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you write and run RISC-V assembly programs in a didactic simulator."
+  },
+  "croc-an-end-to-end-open-source-extensible-risc-v-mcu-platform-to-democratize-sil": {
+   "date": "2026-12-11",
+   "hash": "0e1bebd5879caed1",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a complete open-source RISC-V microcontroller platform and its design flow, from RTL toward tapeout."
+  },
+  "cs61c-great-ideas-in-computer-architecture": {
+   "date": "2026-12-11",
+   "hash": "6f7717754022892e",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Covers C, RISC-V assembly, and how a RISC-V datapath, caches and parallelism work. Lectures, labs and projects are public, so you can practise alongside the material."
+  },
+  "cv32e40p": {
+   "date": "2026-12-11",
+   "hash": "1a2894f15d17db14",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows an in-order 4-stage RV32IMFCXpulp CPU based on RI5CY from PULP-Platform, which you can study as a pipelined core design."
+  },
+  "cva6": {
+   "date": "2026-12-11",
+   "hash": "679c20628c6e87b5",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a configurable 6-stage RISC-V core for application and embedded use, with application-class configurations that boot Linux."
+  },
+  "dabao-evaluation-board": {
+   "date": "2026-12-11",
+   "hash": "09bbbfa776aa356c",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you experiment with a Baochip-1x SoC built around a single-core VexRiscv RV32-IMAC core at 350 MHz, a 32-bit RISC-V target for learning on small hardware."
+  },
+  "darkriscv": {
+   "date": "2026-12-11",
+   "hash": "88b4ede254781e44",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Provides a small RV32-E/I soft-core CPU in Verilog, optimized for FPGAs, to study and run."
+  },
+  "dc-roma-laptop-i": {
+   "date": "2026-12-11",
+   "hash": "2810d026ce87ba17",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you use a RISC-V laptop with a quad-core 64-bit StarFive JH7110 SoC as a daily machine for learning and trying RISC-V software."
+  },
+  "dc-roma-laptop-ii": {
+   "date": "2026-12-11",
+   "hash": "d2256633f36fdb41",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you use a RISC-V laptop with a 64-bit SpacemiT K1 SoC and eight X60 cores as a machine for learning and trying RISC-V software."
+  },
+  "dc-roma-mainboard-i": {
+   "date": "2026-12-11",
+   "hash": "fd10afb34f5b105b",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you build or run a RISC-V system around a quad-core 64-bit StarFive JH7110 SoC on a DeepComputing mainboard."
+  },
+  "dc-roma-mainboard-ii-ai-pc": {
+   "date": "2026-12-11",
+   "hash": "38f5ca998ba45d69",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you work on a RISC-V AI PC mainboard with an ESWIN EIC7702X SoC and eight SiFive P550 cores in a 64-bit design."
+  },
+  "debian-risc-v-port": {
+   "date": "2026-12-11",
+   "hash": "f9760392b3dc8df8",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Covers the status of Debian on riscv64, including installation images and porting notes."
+  },
+  "debug-specification": {
+   "date": "2026-12-11",
+   "hash": "729c8003b0105fcb",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Describes external debug support: the debug module, triggers and the JTAG transport."
+  },
+  "design-of-the-risc-v-instruction-set-architecture": {
+   "date": "2026-12-11",
+   "hash": "f3d505024fa078c8",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Explains the structure of the RISC-V instruction set architecture through its designer's PhD dissertation."
+  },
+  "didactic-risc-v": {
+   "date": "2026-12-11",
+   "hash": "6eb8c504b50df0aa",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Walks through a didactic RV32I Zmmul Zicsr implementation with a 3-stage pipeline, built in Logisim Evolution and SystemVerilog."
+  },
+  "digital-design-and-computer-architecture-risc-v-edition": {
+   "date": "2026-12-11",
+   "hash": "cd8ab9c3e78ca004",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Introduces digital logic design and shows how to implement a RISC-V processor, building from foundations up to a working design."
+  },
+  "easy-risc-v": {
+   "date": "2026-12-11",
+   "hash": "2811e49c84ed939e",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Walks through RISC-V assembly with an interactive emulator, covering RV32I and some of the privileged architecture, so you can try instructions as you read."
+  },
+  "elf-psabi": {
+   "date": "2026-12-11",
+   "hash": "caaeaa4645d2531d",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Specifies the calling convention, register usage, data layout and ELF format that compilers, linkers and loaders agree on."
+  },
+  "emulsiv": {
+   "date": "2026-12-11",
+   "hash": "96ffe281839aeda4",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you watch a minimal 32-bit RISC processor run programs in a visual simulator of Virgule, a processor based on the RISC-V architecture."
+  },
+  "enabling-heterogeneous-multicore-soc-research-with-risc-v-and-esp": {
+   "date": "2026-12-11",
+   "hash": "db3a703be4d2005d",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows how to build heterogeneous multicore RISC-V systems-on-chip hands-on with the ESP platform."
+  },
+  "entropic-r32-p5": {
+   "date": "2026-12-11",
+   "hash": "639672d17607ac73",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a 5-stage pipelined RV32I CPU in Verilog with dynamic branch prediction and a 64-entry BTB, verified with cocotb, taken through SKY130 with OpenLane2 and synthesized for FPGA."
+  },
+  "esp32c2-devkit": {
+   "date": "2026-12-11",
+   "hash": "60045d8f519d8408",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you prototype IoT applications on an ESP32C2 board with a single-core 32-bit RISC-V core running at 120 MHz."
+  },
+  "esp32c3-devkit": {
+   "date": "2026-12-11",
+   "hash": "05a1964df7be6178",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you prototype IoT applications on an ESP32C3 board with a single-core 32-bit RISC-V core running at 160 MHz."
+  },
+  "esp32c5-devkit": {
+   "date": "2026-12-11",
+   "hash": "4ca410e17a31db2f",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you prototype IoT applications on an ESP32C5 board with a single-core 32-bit RISC-V core running at 240 MHz."
+  },
+  "esp32c6-devkit": {
+   "date": "2026-12-11",
+   "hash": "274a6f97d1090b18",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you prototype IoT applications on an ESP32C6 board with a single-core 32-bit RISC-V core running at 160 MHz."
+  },
+  "esp32h2-devkit": {
+   "date": "2026-12-11",
+   "hash": "550a0309d6cdc27d",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you prototype IoT applications on an ESP32H2 board with a single-core 32-bit RISC-V core running at 96 MHz."
+  },
+  "esp32p4-ev-board": {
+   "date": "2026-12-11",
+   "hash": "d78db3f3d14fdc8b",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you prototype applications on an ESP32P4 evaluation board with a dual-core 32-bit RISC-V processor running at 360 MHz."
+  },
+  "fedora-risc-v": {
+   "date": "2026-12-11",
+   "hash": "6b73aa27269daee8",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Covers running Fedora on RISC-V: available images, supported boards and how to help."
+  },
+  "foundations-of-risc-v-assembly-programming-lfd117x": {
+   "date": "2026-12-11",
+   "hash": "062b27710df74fa4",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Explains what a RISC-V processor executes: registers, instructions, calling conventions and the toolchain. Aims to prepare you to understand and debug RISC-V (dis)assembly applications."
+  },
+  "freertos-on-risc-v": {
+   "date": "2026-12-11",
+   "hash": "38b8fa4aa4fd935d",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows how to run the FreeRTOS kernel on RISC-V microcontrollers."
+  },
+  "freess-a-web-based-educational-simulator-for-a-risc-v-inspired-superscalar-proce": {
+   "date": "2026-12-11",
+   "hash": "08c4ee6b91dfff56",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Teaches superscalar execution with a browser-based simulator of a RISC-V-inspired processor that uses Tomasulo-style dynamic scheduling."
+  },
+  "go-risc-v-emulator": {
+   "date": "2026-12-11",
+   "hash": "890dbed598fc3e0a",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a Go implementation of RV32I+M that can run Doom, which you can read to see how an emulator is built."
+  },
+  "grande-risco-5": {
+   "date": "2026-12-11",
+   "hash": "4e7d87a25e2cbf09",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows an educational RV32I multi-cycle processor with a 5-stage pipeline."
+  },
+  "guide-to-computer-processor-architecture": {
+   "date": "2026-12-11",
+   "hash": "144fc90474804fdf",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Builds successive RISC-V processor implementations of increasing difficulty, from a simple pipeline to multicore, each expressed as high-level synthesis code in C++."
+  },
+  "hades-v": {
+   "date": "2026-12-11",
+   "hash": "d4abbb122fcb9da6",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Guides you through building a pipelined 32-bit RISC-V processor in SystemVerilog with FPGA tools, with hands-on hardware/software co-design exercises on the Basys3 FPGA board."
+  },
+  "hands-on-risc-v-processor-design": {
+   "date": "2026-12-11",
+   "hash": "f30c0c8d3e784fa2",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Teaches RISC-V processor design in SystemVerilog, covering computer architecture and the RISC-V ISA with hands-on practice designing RISC-V based processors."
+  },
+  "hazard3": {
+   "date": "2026-12-11",
+   "hash": "7da54218132c05d9",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a 3-stage RV32IMACZb* processor with debug support, which you can read as a compact core design."
+  },
+  "hifive-premier-p550": {
+   "date": "2026-12-11",
+   "hash": "54c54c0e8bc131f7",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you develop on a SiFive P550 quad-core 64-bit development system with the ESWIN EIC7700X SoC. The P550 core complex is fabricated in a 12nm process."
+  },
+  "hifive-unmatched": {
+   "date": "2026-12-11",
+   "hash": "17672675faa97b57",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you do RISC-V Linux development on a 64-bit SiFive U74-MC board in a standard PC form factor. The board is discontinued."
+  },
+  "hifive1": {
+   "date": "2026-12-11",
+   "hash": "12ea47dc435456dd",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you prototype and develop RISC-V software on an Arduino-compatible board with the SiFive Freedom E310 SoC (FE310-G000), a 32-bit E31 core at 256 MHz. The board is discontinued."
+  },
+  "hifive1-rev-b": {
+   "date": "2026-12-11",
+   "hash": "bf06b80d36c97908",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you prototype RISC-V software for IoT and embedded use on an Arduino-compatible board with the FE310-G002 SoC and an ESP32-SOLO-1 Wi-Fi and Bluetooth module. The board is discontinued."
+  },
+  "ibex": {
+   "date": "2026-12-11",
+   "hash": "aa9ed90865e9d003",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a small RV32 core in SystemVerilog from lowRISC, used in OpenTitan, with a high level of verification."
+  },
+  "introduction-to-risc-v-lfd110": {
+   "date": "2026-12-11",
+   "hash": "0d6d82f7c2320405",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Gives a self-paced overview of the RISC-V ISA, its extensions and profiles, the technical specifications and the community ecosystem around it."
+  },
+  "iommu": {
+   "date": "2026-12-11",
+   "hash": "257ab95d8afef8d0",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Describes address translation and protection for devices that perform DMA."
+  },
+  "is-risc-v-the-future": {
+   "date": "2026-12-11",
+   "hash": "468711168c648503",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Examines RISC-V's future potential, including how barriers between processor types are breaking down and more complex, higher performance RISC-V cores are on the horizon."
+  },
+  "kianv": {
+   "date": "2026-12-11",
+   "hash": "c954e6a3fb0094a8",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows an RV32IMA SoC with SV32 MMU support that runs Linux and XV6, for ASIC and FPGA."
+  },
+  "kronos": {
+   "date": "2026-12-11",
+   "hash": "d04c7a8353030f26",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a 3-stage in-order RV32I_Zicsr_Zifencei core aimed at FPGA implementations."
+  },
+  "leaf": {
+   "date": "2026-12-11",
+   "hash": "525b6d89b892128f",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a small RV32I SoC written in VHDL for portable applications, targeting FPGA and ASIC."
+  },
+  "learn-fpga-episode-i-from-blinky-to-risc-v": {
+   "date": "2026-12-11",
+   "hash": "0afca2c216804e04",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Guides you through designing an FPGA-based RISC-V softcore, starting from a basic Verilog blinker and using tools such as yosys and nextpnr."
+  },
+  "learn-fpga-episode-ii-pipelining": {
+   "date": "2026-12-11",
+   "hash": "f6cffddca32dc4c1",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Extends the basic RISC-V softcore from episode I with pipelining and performance optimizations."
+  },
+  "learn-with-shakti": {
+   "date": "2026-12-11",
+   "hash": "fe2e9418390cfe9a",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Offers tutorials on RISC-V assembly programming using the RISC-V toolchain."
+  },
+  "licheebook-4a": {
+   "date": "2026-12-11",
+   "hash": "01f0a6f35c197ef3",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you use a RISC-V laptop-style device with the TH1520 SoC and four T-HEAD C910 cores in a 64-bit design. The Sipeed wiki covers the board."
+  },
+  "licheepi-3a": {
+   "date": "2026-12-11",
+   "hash": "d748668ddb61b455",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you work with a 64-bit RISC-V board using the SpacemiT K1 SoC with eight X60 cores. Sipeed wiki pages introduce the board."
+  },
+  "licheepi-4a": {
+   "date": "2026-12-11",
+   "hash": "1f9b0582143aff87",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you work with a 64-bit RISC-V board using the TH1520 SoC and four T-HEAD C910 cores. The Sipeed wiki provides a board introduction."
+  },
+  "licheepi-console-4a": {
+   "date": "2026-12-11",
+   "hash": "ad5c475ee2ff0cae",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you use a 64-bit RISC-V console-style device with the TH1520 SoC and four T-HEAD C910 cores. The Sipeed wiki covers the board."
+  },
+  "licheerv-d1": {
+   "date": "2026-12-11",
+   "hash": "d41c249f556c53a4",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you try 64-bit RISC-V on a board with the AllWinner D1 SoC and a single T-HEAD C906 core. The Sipeed wiki covers the Lichee Dock."
+  },
+  "licheerv-nano": {
+   "date": "2026-12-11",
+   "hash": "ed0bb859cf7c55d4",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you try 64-bit RISC-V on a board with the SG2002 SoC and a single T-HEAD C906 core. The Sipeed wiki covers the board."
+  },
+  "linuxfoundationx-building-a-risc-v-cpu-core": {
+   "date": "2026-12-11",
+   "hash": "4ea90069ac0e065d",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows how to create a RISC-V CPU using open-source circuit design tools, methodologies and microarchitecture, working from your browser."
+  },
+  "linuxfoundationx-risc-v-toolchain-and-compiler-optimization-techniques": {
+   "date": "2026-12-11",
+   "hash": "30085dfb5253604c",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Develops working knowledge of compiler toolchain internals and compiler optimization techniques, with a focus on RISC-V applications."
+  },
+  "llvm-risc-v-user-guide": {
+   "date": "2026-12-11",
+   "hash": "cab9884994237224",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Explains which extensions and profiles Clang and LLVM support and how to target them when compiling for RISC-V."
+  },
+  "longan-nano": {
+   "date": "2026-12-11",
+   "hash": "48c1cbc4ef8c2f69",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you try 32-bit RISC-V on a small Sipeed board based on the GD32VF103CBT6 SoC, with a single core at 108 MHz. The Sipeed wiki provides documentation."
+  },
+  "m0sense": {
+   "date": "2026-12-11",
+   "hash": "39b0c7f0f2c6a10a",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you try 32-bit RISC-V on a Sipeed board built on the BL702 SoC, with a single core at 144 MHz. The Sipeed wiki provides documentation."
+  },
+  "maestro": {
+   "date": "2026-12-11",
+   "hash": "b57516838008002d",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a 5-stage pipeline RV32I implementation written in VHDL."
+  },
+  "mailing-lists": {
+   "date": "2026-12-11",
+   "hash": "ef956cb793815534",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lists public RISC-V International mailing lists, including technical groups and announcements, so you can follow and join discussions."
+  },
+  "milk-v-duo": {
+   "date": "2026-12-11",
+   "hash": "94f1b81b417e9d50",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you run Linux and RTOS on a compact development board with the CV1800B chip and a T-HEAD C906 core, aimed at AIoT, DIY and embedded projects."
+  },
+  "milk-v-duo-s": {
+   "date": "2026-12-11",
+   "hash": "7043c9aa6a2087bb",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you work with a Duo variant that has the SG2000 controller, 512MB memory, Wi-Fi 6 and Bluetooth 5, a USB 2.0 host port and 100Mbps Ethernet."
+  },
+  "milk-v-duo256m": {
+   "date": "2026-12-11",
+   "hash": "9189b33a1aeabe40",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you run Linux and RTOS on a Duo variant with 256M memory and the SG2002 chip (1.0TOPS@INT8), including switching between RISC-V and ARM architectures."
+  },
+  "milk-v-jupiter": {
+   "date": "2026-12-11",
+   "hash": "39e6712e95c8d313",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you build a RISC-V PC around the SpacemiT K1 SoC in a Mini ITX board that supports RVA22 and RVV1.0, with a standard PCIe connector and dual Gigabit Ethernet."
+  },
+  "milk-v-mars": {
+   "date": "2026-12-11",
+   "hash": "2ddd6a7f483250ff",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you work on a credit-card-sized RISC-V single board computer with the StarFive JH7110 (four SiFive U74 cores), up to 8GB LPDDR4, USB ports and HDMI."
+  },
+  "milk-v-meles": {
+   "date": "2026-12-11",
+   "hash": "e1abe01d5a5f6dc1",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you work on a credit-card-sized RISC-V single board computer with the TH1520 and a quad-core RISC-V 64GCV C910 that runs up to 2.0GHz, with AI capability."
+  },
+  "milk-v-pioneer": {
+   "date": "2026-12-11",
+   "hash": "f52e89ac5ab83b74",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you develop natively on RISC-V using an mATX motherboard with the SOPHON SG2042 and 64 T-HEAD C910 cores, with PC-like interfaces and a desktop experience."
+  },
+  "milk-v-vega": {
+   "date": "2026-12-11",
+   "hash": "26898cc9aeb6d642",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows RISC-V in networking: a 10 Gigabit switch with the FSL1030M SoC and UX608 core, offering L2 bridging, L2 multicast, storm suppression, VLAN functions, STP, RSTP and QinQ."
+  },
+  "mit-6-1810-operating-system-engineering": {
+   "date": "2026-12-11",
+   "hash": "cf59308d163a82c0",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Teaches operating systems on RISC-V by reading and extending xv6, a small Unix for RV64, through a series of labs."
+  },
+  "mit-6-191-computation-structures": {
+   "date": "2026-12-11",
+   "hash": "6dcb9446c826668a",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Introduces computer architecture through digital logic, RISC-V assembly and processor design, in MIT's course formerly numbered 6.004."
+  },
+  "mriscv": {
+   "date": "2026-12-11",
+   "hash": "5b0049a19ea8dca0",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a 32-bit microcontroller built around a RISC-V core."
+  },
+  "nand2tetris": {
+   "date": "2026-12-11",
+   "hash": "3053ef034d414bbd",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Builds a computer from logic gates using a hardware simulator, showing how simple components combine into a working machine."
+  },
+  "neorv32": {
+   "date": "2026-12-11",
+   "hash": "daa94009f1031a39",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows an MCU-class 32-bit RISC-V soft-core CPU and microcontroller-like SoC in VHDL that you can customize and extend."
+  },
+  "nerv": {
+   "date": "2026-12-11",
+   "hash": "4fd97900d834ded4",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Provides a naive educational RISC-V processor to study as a simple core design."
+  },
+  "nox": {
+   "date": "2026-12-11",
+   "hash": "d877a80f4bb4d3a6",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a small RV32I core written in SystemVerilog."
+  },
+  "ok7110-c": {
+   "date": "2026-12-11",
+   "hash": "c8e7b426ee0cdbcf",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you develop on a single board computer with the StarFive JH7110 processor (quad-core SiFive U74), supporting industrial vision applications and Linux 5.15.0."
+  },
+  "onionsoc": {
+   "date": "2026-12-11",
+   "hash": "f804df1fe744da49",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows an RV32IM SoC in SystemVerilog with a 5-stage core, caches, AXI-Lite bus, DMA and JTAG debug, verified against a Python golden model with cocotb."
+  },
+  "online-risc-v-assembler": {
+   "date": "2026-12-11",
+   "hash": "5a3bde93f39ca51e",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you assemble, link and inspect RISC-V programs in your browser using GNU binutils."
+  },
+  "open-nexus-os": {
+   "date": "2026-12-11",
+   "hash": "fbc5afa707f0a7b2",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Explores a research OS in Rust for RV64, showing how a capability-based microkernel, userspace drivers and a desktop fit together. Runs on QEMU virt, with early Banana Pi BPI-F3 support."
+  },
+  "ox64": {
+   "date": "2026-12-11",
+   "hash": "a1fc3bf515414e97",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you explore a 64-bit RISC-V board using the BL808 SoC, which combines T-HEAD C906, E907 and E902 cores."
+  },
+  "past-present-and-future-of-risc-v": {
+   "date": "2026-12-11",
+   "hash": "09e646ef39619baa",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Gives an overview of how RISC-V has evolved, in a talk by Krste Asanović on YouTube."
+  },
+  "pequeno": {
+   "date": "2026-12-11",
+   "hash": "cfb42df44dae530c",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a 5-stage pipelined in-order RISC-V core compliant with RV32I, for studying pipeline design."
+  },
+  "peri-a-posit-enabled-risc-v-core": {
+   "date": "2026-12-11",
+   "hash": "71e5eac0f7511972",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows how a RISC-V core can be extended with posit arithmetic, as a study of an advanced ISA extension."
+  },
+  "picorv32": {
+   "date": "2026-12-11",
+   "hash": "3b719cec11a57a51",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a size-optimized RISC-V CPU, useful for studying a compact core."
+  },
+  "pinetab-v": {
+   "date": "2026-12-11",
+   "hash": "171001d08f39b1f2",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you use a 10.1-inch RISC-V Linux tablet with a detachable keyboard, a StarFive JH7110 SoC with four SiFive U74 cores, 8GB RAM and 128GB storage. It is an experimental device."
+  },
+  "piscado": {
+   "date": "2026-12-11",
+   "hash": "45af2228545e5c10",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a RISC-V simulator written in Python during Twitch live coding, which you can read to see how a simulator works."
+  },
+  "platform-level-interrupt-controller-plic": {
+   "date": "2026-12-11",
+   "hash": "60818ba41f7749ab",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Describes the classic external interrupt controller found on most RISC-V boards."
+  },
+  "porting-software-to-risc-v-lfd114": {
+   "date": "2026-12-11",
+   "hash": "7e43d7aa4ad458da",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Covers porting and optimizing performance-critical software across instruction sets, operating systems and firmware onto RISC-V platforms."
+  },
+  "qemu": {
+   "date": "2026-12-11",
+   "hash": "1e67f02ddb22afba",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you boot Linux and other operating systems on emulated RISC-V machines, using full-system or user-mode emulation."
+  },
+  "qtrvsim": {
+   "date": "2026-12-11",
+   "hash": "8eb50174cc57cae6",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you run RISC-V programs on an educational CPU simulator with cache and pipeline visualization."
+  },
+  "rars": {
+   "date": "2026-12-11",
+   "hash": "14045ada05e5d018",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you write RISC-V assembly in an IDE and step through it with an assembler and runtime simulator (RV32/RV64 IMFD)."
+  },
+  "raspberry-pi-pico-2": {
+   "date": "2026-12-11",
+   "hash": "f3522ca456bb8b9a",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you work with the RP2350 microcontroller, which has dual Hazard3 RISC-V cores at 150 MHz in a 32-bit design."
+  },
+  "rcore-tutorial": {
+   "date": "2026-12-11",
+   "hash": "24b4e7f8329565fd",
+   "model": "qwen.qwen3-next-80b-a3b",
+   "summary": "Builds an operating system for RISC-V in Rust, starting from bare metal through processes and file systems."
+  },
+  "renode": {
+   "date": "2026-12-11",
+   "hash": "3671775ba1b0f0a3",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you run unmodified embedded software on simulated RISC-V boards and SoCs, using a framework for developing, testing and debugging embedded systems."
+  },
+  "reonv": {
+   "date": "2026-12-11",
+   "hash": "422470855d927568",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows how the Leon3 VHDL processor model, originally SPARC V8, was modified to the RISC-V ISA."
+  },
+  "return-oriented-programming-in-risc-v": {
+   "date": "2026-12-11",
+   "hash": "8461ca3a92b4eb96",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Demonstrates return-oriented programming on RISC-V as a security case study."
+  },
+  "ripes": {
+   "date": "2026-12-11",
+   "hash": "783c2a222cbe5d8d",
+   "model": "qwen.qwen3-next-80b-a3b",
+   "summary": "Walks through single-cycle and pipelined RISC-V datapaths and caches using a graphical simulator and assembly editor."
+  },
+  "risc-v-ale": {
+   "date": "2026-12-11",
+   "hash": "868516cb614e7987",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you learn RISC-V assembly language through an online interactive learning environment."
+  },
+  "risc-v-architectural-tests": {
+   "date": "2026-12-11",
+   "hash": "ace9e35a00b78ccc",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you run the official architectural tests, assembly-language tests that check whether an implementation matches the RISC-V specification."
+  },
+  "risc-v-assembly-introduction-portuguese": {
+   "date": "2026-12-11",
+   "hash": "1e693d5f349963e4",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Introduces the basics of the RISC-V IM architecture in Portuguese, with practice in the EGG emulator."
+  },
+  "risc-v-for-hpc-where-we-are-and-where-we-need-to-go": {
+   "date": "2026-12-11",
+   "hash": "1e9155359cead64f",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Gives an accessible overview of the state of RISC-V for high-performance computing and what is still needed."
+  },
+  "risc-v-gnu-toolchain": {
+   "date": "2026-12-11",
+   "hash": "240ac3dbaa26d594",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows how to build GCC, binutils, glibc/newlib and GDB cross-compilers for RISC-V."
+  },
+  "risc-v-instruction-encoder-decoder": {
+   "date": "2026-12-11",
+   "hash": "104ac1ae5ff4da06",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you encode RISC-V instructions into machine code and decode them back, online, to see how instruction formats map to bits."
+  },
+  "risc-v-international-on-youtube": {
+   "date": "2026-12-11",
+   "hash": "0f20a2cb21669f14",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Gives access to RISC-V Summit talks, webinars and technical presentations on video."
+  },
+  "risc-v-optimization-guide": {
+   "date": "2026-12-11",
+   "hash": "a8f764f8fa0a510e",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Gives actionable optimization recommendations for developers writing software that runs on RISC-V."
+  },
+  "risc-v-software-ecosystem-dashboard": {
+   "date": "2026-12-11",
+   "hash": "4fdc101a60b068db",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows where RISC-V support stands across key open-source projects."
+  },
+  "risc-v-steel": {
+   "date": "2026-12-11",
+   "hash": "bccfa45eecdf9c95",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a microcontroller IP core implementing RV32I with Zicsr and Machine mode."
+  },
+  "risc-v-system-on-chip-design": {
+   "date": "2026-12-11",
+   "hash": "c0509ccdb4833ea2",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Covers designing a complete, Linux-capable RISC-V SoC, using the open CORE-V Wally core as the worked example."
+  },
+  "risc-v-vector-primer": {
+   "date": "2026-12-11",
+   "hash": "63e63e58e5f92e4b",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Explains the RISC-V Vector Extension through open, chapter-based documentation with examples and diagrams."
+  },
+  "riscado-v": {
+   "date": "2026-12-11",
+   "hash": "25cb14edafb752b4",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a simple RV32I implementation in Verilog."
+  },
+  "risco-5": {
+   "date": "2026-12-11",
+   "hash": "4b188e7604fa3fdf",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a multi-cycle RISC-V processor implementing RV32I/E with optional M, built over a few days off."
+  },
+  "risco-5s": {
+   "date": "2026-12-11",
+   "hash": "f57e1f0a972eecca",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows how a RISC-V simulator implementing RV32IM is put together, with source code you can read and run."
+  },
+  "riscof": {
+   "date": "2026-12-11",
+   "hash": "4f11e4b250c9cb25",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows how to run the architectural tests on your core and compare the results against a reference model."
+  },
+  "riscv-cpu": {
+   "date": "2026-12-11",
+   "hash": "62ecd88aa601c7c6",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a 6-stage pipelined RV32IM+Zicsr+Zifencei core in SystemVerilog for a Xilinx Zynq-7020 FPGA, with branch prediction, a hardware multiplier/divider, a UART subsystem and hazard handling."
+  },
+  "riscv-dv": {
+   "date": "2026-12-11",
+   "hash": "43fa11611d743ab8",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you generate random instruction sequences to stress-test a RISC-V processor."
+  },
+  "riscv-tests": {
+   "date": "2026-12-11",
+   "hash": "96fb774543b3342b",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Provides small self-checking unit tests for each instruction, useful as a first test suite for a student core."
+  },
+  "rise-project": {
+   "date": "2026-12-11",
+   "hash": "c98f72057d4775e6",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Introduces an industry project that accelerates RISC-V support in compilers, kernels, runtimes and distributions."
+  },
+  "riskow": {
+   "date": "2026-12-11",
+   "hash": "7cd4d8d9af239ba5",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Follows a toy RV32-E core built from scratch during livestreams, running on low-cost FPGAs."
+  },
+  "rocket-chip": {
+   "date": "2026-12-11",
+   "hash": "438041d6f0d5ab93",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows an SoC generator for the in-order Rocket RV64 core, written in Chisel."
+  },
+  "rpu": {
+   "date": "2026-12-11",
+   "hash": "f648e5a275ef8e23",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a basic RISC-V CPU written in VHDL."
+  },
+  "rsd": {
+   "date": "2026-12-11",
+   "hash": "8805590056b346c3",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a RISC-V out-of-order superscalar processor design you can read and study."
+  },
+  "rv64gc-linker-from-scratch-in-go": {
+   "date": "2026-12-11",
+   "hash": "a7d38d42dc5665b3",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows how to write a minimal working RV64GC linker from scratch in Go."
+  },
+  "rvfpga-computer-architecture-with-an-industrial-risc-v-core": {
+   "date": "2026-12-11",
+   "hash": "a56de227c6a3f9d0",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Gives a practical introduction to computer architecture using a commercial RISC-V SoC targeted to an FPGA, plus different simulation tools."
+  },
+  "rvfpga-extended-understanding-computer-architecture": {
+   "date": "2026-12-11",
+   "hash": "97c8805d10c77ae8",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Teaches computer architecture with an updated RVfpga course that uses FPGA and simulation tools."
+  },
+  "rvv-intrinsics-viewer": {
+   "date": "2026-12-11",
+   "hash": "8ba4ab328afb0cbf",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Serves as a lookup for the RISC-V vector extension intrinsics, so you can find what each one does when writing vector code."
+  },
+  "sail-risc-v-model": {
+   "date": "2026-12-11",
+   "hash": "9b2a9914990d01fc",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows the formal, executable specification of the RISC-V ISA written in Sail, which you can read and run as a reference."
+  },
+  "sarv": {
+   "date": "2026-12-11",
+   "hash": "3bda6e072777935c",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a synthesizable in-order RV32 core written in Verilog."
+  },
+  "semihosting": {
+   "date": "2026-12-11",
+   "hash": "f7413c3d2fc28cfd",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Explains how code on a target uses the debugger host for I/O, which is handy on bare metal."
+  },
+  "serv": {
+   "date": "2026-12-11",
+   "hash": "f8c07c38f23ee671",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows the SERV serial RISC-V CPU, a bit-serial core design you can study."
+  },
+  "sgdh-rvsoc": {
+   "date": "2026-12-11",
+   "hash": "180c6d2f73bcd0ee",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a tiny 32-bit rv32acim CPU that runs Linux on FPGA and in simulation."
+  },
+  "sliderule-rv32gc-cheatsheet": {
+   "date": "2026-12-11",
+   "hash": "532fd59754941ec2",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you explore the RV32GC instruction set interactively in the browser, with encoding and decoding utilities."
+  },
+  "spacemit-muse-book": {
+   "date": "2026-12-11",
+   "hash": "34713884b90f254d",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you use a SpacemiT device built on the K1 SoC with eight X60 cores in a 64-bit design, for trying RISC-V software."
+  },
+  "spacemit-muse-box": {
+   "date": "2026-12-11",
+   "hash": "f52d69e8b83c3fce",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you use a SpacemiT device built on the K1 SoC with eight X60 cores in a 64-bit design, for trying RISC-V software."
+  },
+  "spacemit-muse-card": {
+   "date": "2026-12-11",
+   "hash": "160521511b3411fd",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you use a SpacemiT device built on the M1 SoC with eight X60 cores in a 64-bit design, for trying RISC-V software."
+  },
+  "spacemit-muse-pi": {
+   "date": "2026-12-11",
+   "hash": "b9f7cd3fcbd0ff53",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you use a SpacemiT board built on the M1 SoC with eight X60 cores in a 64-bit design, for trying RISC-V software."
+  },
+  "spacemit-muse-pi-pro": {
+   "date": "2026-12-11",
+   "hash": "4b5ed51898dcd4e3",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you use a SpacemiT board built on the M1 SoC with eight X60 cores in a 64-bit design, for trying RISC-V software."
+  },
+  "spike": {
+   "date": "2026-12-11",
+   "hash": "96a15f5d52b01d2c",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you run programs on the reference RISC-V ISA simulator, to check implementations and try out new extensions."
+  },
+  "star-64": {
+   "date": "2026-12-11",
+   "hash": "dc2b0417707c854d",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you work with a quad-core 64-bit SiFive U74 board on the StarFive JH7110, with 8GB LPDDR4, QSPI NOR flash, microSD, MIPI-DSI and MIPI-CSI interfaces."
+  },
+  "step-by-step-risc-v-compiler-development": {
+   "date": "2026-12-11",
+   "hash": "cb0ca6f5dee6dfb7",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Gives a practical, step-by-step guide to developing a C compiler that targets RISC-V."
+  },
+  "step-by-step-risc-v-os-development": {
+   "date": "2026-12-11",
+   "hash": "4f0ee2919978af60",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Gives a practical guide to developing a RISC-V operating system from scratch, with course materials hosted in a GitHub repository."
+  },
+  "step-by-step-xv6-riscv-development": {
+   "date": "2026-12-11",
+   "hash": "dad8d7c2c8744f28",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Continues the step-by-step RISC-V OS series by rebuilding xv6-riscv from scratch, covering multitasking, processes and the file system."
+  },
+  "supervisor-binary-interface-sbi": {
+   "date": "2026-12-11",
+   "hash": "0b6a9015c2c90098",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Defines the interface between an OS kernel and machine-mode firmware such as OpenSBI."
+  },
+  "teaching-experiences-with-rvfpga": {
+   "date": "2026-12-11",
+   "hash": "8b034cc7bc914f50",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Describes how RVfpga and the Ripes simulator were used in two university courses, with links to related teaching materials, papers, talks and tools."
+  },
+  "the-risc-v-reader-an-open-architecture-atlas": {
+   "date": "2026-12-11",
+   "hash": "42598f98c481b09c",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Introduces the RISC-V instruction set, written by David Patterson and Andrew Waterman."
+  },
+  "tinyriscv": {
+   "date": "2026-12-11",
+   "hash": "8d5b67fa26c54adb",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a very simple, easy-to-understand RISC-V core for learning how a CPU is built."
+  },
+  "tutorial-basic-rv32s": {
+   "date": "2026-12-11",
+   "hash": "87b63558b0183b43",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lays out a microarchitectural roadmap for learning RISC-V processor design from scratch, from a single-cycle design to a 5-stage pipeline with FPGA verification."
+  },
+  "tutorial-risc-v-vector-extension-demystified": {
+   "date": "2026-12-11",
+   "hash": "1014f40da3d5932b",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Gives an in-depth introduction to the RISC-V vector extension."
+  },
+  "ubuntu-for-risc-v": {
+   "date": "2026-12-11",
+   "hash": "d0ecc3fdaeaadf46",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you run Ubuntu images on RISC-V boards and QEMU, giving a familiar developer environment for RISC-V."
+  },
+  "vector-c-intrinsics": {
+   "date": "2026-12-11",
+   "hash": "87a28f08074b4bb5",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Documents the C intrinsics for programming the Vector extension directly from C."
+  },
+  "venus": {
+   "date": "2026-12-11",
+   "hash": "096c768bc5cd7b6a",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you write and run RISC-V programs in a browser-based simulator built for teaching, the version used in Berkeley CS61C."
+  },
+  "vestarv": {
+   "date": "2026-12-11",
+   "hash": "76e9a9cdfef84731",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows an RV32IMACZb* mixed-signal MCU SoC for ASIC and FPGA, with HDL sources, a user guide, an ISA verification suite and simulation instructions. It was fabricated as the Myshkin ASIC."
+  },
+  "vexriscv": {
+   "date": "2026-12-11",
+   "hash": "b7bbc8155c7e1b8b",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows an FPGA-friendly 32-bit RISC-V CPU written in SpinalHDL."
+  },
+  "webrisc-v": {
+   "date": "2026-12-11",
+   "hash": "3bbdc3fef6295a74",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you watch RV32IM and RV64IM programs run in a web-based graphical simulation that visualizes the pipeline."
+  },
+  "webrisc-v-a-64-bit-risc-v-pipeline-simulator-for-computer-architecture-classes": {
+   "date": "2026-12-11",
+   "hash": "d319035c9dca4ea1",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Lets you explore processor pipelines with a browser-based 64-bit RISC-V pipeline simulator designed for computer-architecture courses."
+  },
+  "why-your-phone-is-so-fast-the-sports-car-vs-the-truck": {
+   "date": "2026-12-11",
+   "hash": "4cfacde46a9dcf94",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Explains in accessible terms how computers keep getting faster, starting from Moore's law and the transistor doubling it describes, and touching on instruction set choices."
+  },
+  "writing-a-risc-v-os-from-scratch": {
+   "date": "2026-12-11",
+   "hash": "3c12675f46e79999",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows how to write your first operating system for RISC-V from scratch in about 1,000 lines of code."
+  },
+  "x264-sad-optimization-with-risc-v-vector": {
+   "date": "2026-12-11",
+   "hash": "0dc47241b500ae46",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows how to optimize the Sum of Absolute Differences (SAD) function in x264 with the RISC-V Vector 1.0 extension for the RVA23 profile, reporting up to 4x speedup over scalar C code."
+  },
+  "xiangshan": {
+   "date": "2026-12-11",
+   "hash": "3da05c45b7b61e70",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Shows a high-performance out-of-order RV64 processor in Chisel, developed in the open."
+  },
+  "zephyr-on-risc-v": {
+   "date": "2026-12-11",
+   "hash": "8feee439f6635863",
+   "model": "claude-sonnet (initial import)",
+   "summary": "Covers running the Zephyr RTOS on RISC-V, including supported features and boards."
+  }
+ },
+ "note": "Generated by site/scripts/summarize.py. Edit a summary here by hand if needed; keep its hash."
+}

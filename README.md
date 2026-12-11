@@ -19,10 +19,12 @@ The official references from RISC-V International. Everything else on this page 
 
 | Resource | What you get | Access |
 |---|---|---|
-| **RISC-V Specifications** | The ISA manual: Volume I (Unprivileged), Volume II (Privileged) and Volume III (Profiles such as RVA23), plus the other ratified specifications, as browsable HTML. | [docs.riscv.org](https://docs.riscv.org/) |
-| **RISC-V ISA Explorer** | Every extension and profile with its instructions, encodings, CSRs and dependencies. Build a configuration and get a valid `-march` string, compare profiles, and jump to the spec section for each extension. | [tech.riscv.org/isa-explorer](https://tech.riscv.org/isa-explorer/) |
+| **Training and Certification** | Free and paid courses from RISC-V International and the Linux Foundation, and the RVFA exam. | [riscv.org](https://riscv.org/community/training/) |
+| **RISC-V Specifications** | The ISA manual (Unprivileged, Privileged, Profiles) and the other ratified specs, as HTML. | [docs.riscv.org](https://docs.riscv.org/) |
+| **RISC-V ISA Explorer** | Every extension and profile with instructions, encodings and CSRs; build a valid `-march`. | [tech.riscv.org/isa-explorer](https://tech.riscv.org/isa-explorer/) |
 | **Ratified Specifications** | The list of ratified specifications and their release history. | [riscv.org](https://riscv.org/specifications/ratified/) |
-| **Training and Certification** | Free and paid courses from RISC-V International and the Linux Foundation, and the RISC-V Foundational Associate (RVFA) exam. | [riscv.org](https://riscv.org/community/training/) |
+| **RISC-V Insider** | Individual sign-up for the monthly newsletters, early notice of events, training and courses. | [riscv.org](https://riscv.org/members/join/individual/) |
+| **Community Events** | Virtual and in-person RISC-V community events worldwide; join regional groups for alerts. | [community.riscv.org](https://community.riscv.org/) |
 
 ---
 
