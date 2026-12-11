@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Learn RISC-V · {{COUNT}} courses, books, tools, cores and boards</title>
+  <meta name="description" content="A community-curated guide to learning RISC-V: {{COUNT}} courses, books, tools, open cores, boards and papers, with learning paths, search and the official specifications.">
+  <link rel="canonical" href="{{SITE_URL}}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RISC-V International">
+  <meta property="og:title" content="Learn RISC-V">
+  <meta property="og:description" content="{{COUNT}} community-curated RISC-V learning resources: courses, books, tools, open cores, boards and papers.">
+  <meta property="og:url" content="{{SITE_URL}}">
+  <meta property="og:image" content="{{SITE_URL}}og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#14141e" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f5fb" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 170'%3E%3Cpath fill='%23F4B01B' d='M91.6,58.2c0,22.9-13.9,43.7-40.9,48.6l38.1,45.1l3.4-4.8L161,49.9V9H49.3C77.7,11.7,91.6,35.3,91.6,58.2z'/%3E%3Cpath fill='%232C356D' d='M13.2,85.9h26.4C59,85.9,68.7,72,68.7,58.2c0-13.9-9.7-27.1-29.1-27.1H3.5v135.3h67.3L13.2,97.1V85.9z M111,159.5l50.6-70.8v77.7H106L111,159.5z'/%3E%3C/svg%3E">
+  <link rel="alternate" type="application/json" href="resources.json" title="All resources (JSON)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css?v={{VERSION}}">
+  <script>
+    // Theme before first paint, so a light-mode visitor never sees a dark flash.
+    (function () {
+      try {
+        var t = localStorage.getItem('riscv-learn-theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <!-- kapa.ai "Ask AI": the same assistant and website id as the ISA Explorer
+       (tech.riscv.org is on its domain allowlist). The id is a public
+       client-side identifier, not a secret. The stock launcher is hidden; the
+       page has its own "Ask AI" buttons, which call window.Kapa.open(). -->
+  <script
+    async
+    src="https://widget.kapa.ai/kapa-widget.bundle.js"
+    data-website-id="6105ba2e-b339-4c3e-83a2-3867bcc2e75e"
+    data-project-name="Learn RISC-V"
+    data-project-color="#2C356D"
+    data-project-logo="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2072%2072%22%3E%3Crect%20width%3D%2272%22%20height%3D%2272%22%20rx%3D%2216%22%20fill%3D%22%230E3061%22%2F%3E%3Cg%20transform%3D%22translate%288%2012%29%22%3E%3Cg%20fill%3D%22%23ffffff%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.2%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%221%22%20y%3D%2217%22%20width%3D%2241%22%20height%3D%2225%22%20rx%3D%2210%22%2F%3E%3Cpath%20d%3D%22M3.5%2035%201.2%2046.8%2013%2041Z%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%230E3061%22%3E%3Ccircle%20cx%3D%2211.5%22%20cy%3D%2229.5%22%20r%3D%223.3%22%2F%3E%3Ccircle%20cx%3D%2221.5%22%20cy%3D%2229.5%22%20r%3D%223.3%22%2F%3E%3Ccircle%20cx%3D%2231.5%22%20cy%3D%2229.5%22%20r%3D%223.3%22%2F%3E%3C%2Fg%3E%3Cpath%20fill%3D%22%23F68728%22%20d%3D%22M39.6%200.5Q41.36%207.54%2048.4%209.3Q41.36%2011.06%2039.6%2018.1Q37.84%2011.06%2030.8%209.3Q37.84%207.54%2039.6%200.5ZM49.9%2012.7Q51.08%2017.42%2055.8%2018.6Q51.08%2019.78%2049.9%2024.5Q48.72%2019.78%2044%2018.6Q48.72%2017.42%2049.9%2012.7Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+    data-color-scheme-selector="[data-theme='dark']"
+    data-user-analytics-fingerprint-enabled="false"
+    data-button-hide="true"
+    data-modal-z-index="10050"
+    data-modal-example-questions="Where should I start learning RISC-V if I know C but not assembly?,What is the difference between RV32I and RV64I?,What does the RVA23 profile require?"
+    data-modal-example-questions-col-span="12"
+  ></script>
+</head>
+<body>
+  <a class="skip" href="#browse">Skip to resources</a>
+
+  <header class="topbar" id="top">
+    <div class="wrap topbar__in">
+      <a class="brand" href="./" aria-label="Learn RISC-V home">
+        <svg class="brand__logo" viewBox="0 0 1000 175.4" role="img" aria-label="RISC-V"><title>RISC-V</title><g><path fill="var(--logo-mark)" d="M91.6,58.2c0,22.9-13.9,43.7-40.9,48.6l38.1,45.1l3.4-4.8L161,49.9V9H49.3C77.7,11.7,91.6,35.3,91.6,58.2z"/><path fill="var(--logo-ink)" d="M13.2,85.9h26.4C59,85.9,68.7,72,68.7,58.2c0-13.9-9.7-27.1-29.1-27.1H3.5v135.3h67.3L13.2,97.1V85.9z M111,159.5l50.6-70.8v77.7H106L111,159.5z"/><rect fill="var(--logo-ink)" x="392.7" y="35.3" width="22.9" height="107.5"/><path fill="var(--logo-ink)" d="M552,119.3l-119.1-0.1v23.6h120c9,0,16.7-3.5,22.9-9.7s9.7-13.9,9.7-22.9s-3.5-16.6-9.7-22.9 c-6.2-6.2-13.9-9.7-22.9-9.7L465.6,77c-5.1,0-9.3-4.2-9.4-9.3l0,0l0,0c0-5.2,4.2-9.3,9.4-9.3l119.9-0.1v-23h-120 c-9,0-16.7,3.5-22.9,9.7c-6.2,6.2-9.7,13.9-9.7,22.9s3.5,16.6,9.7,22.9c6.2,6.2,13.9,9,22.9,9h87.2c5.2,0,9.4,4.2,9.3,9.4l0,0l0,0 C562.1,114.8,557.6,119.3,552,119.3z"/><path fill="var(--logo-ink)" d="M650,35.3h99.2v22.9H650c-8.3,0-15.2,2.7-21.5,9c-6.2,6.2-9,13.2-9,21.5s2.8,15.2,9,21.5 c6.3,6.2,13.2,9,21.5,9h99.2v23.6H650c-14.6,0-27.1-5.6-37.5-16s-15.2-22.9-15.2-37.5s4.8-27.1,15.2-37.5 C623,40.9,635.4,35.3,650,35.3z"/><path fill="var(--logo-ink)" d="M342,78.5l-95.7-0.2V58.9l96.7-0.2c5.2,0,9.5,4.2,9.5,9.4l0,0l0,0C352.4,73.9,347.8,78.5,342,78.5z M376,142.8l-30.5-42.3c8.3-0.7,15.2-3.5,20.8-9.7c6.2-6.3,9.7-13.9,9.7-22.9s-3.5-16.7-9.7-22.9s-13.9-9.7-22.9-9.7h-120v107.5 h22.9v-42.3h70.8l30.5,42.3H376z"/><polyline fill="var(--logo-mark)" points="863.7,142.8 800.8,35.3 827.7,35.3 876.8,120.6 926,35.3 952.5,35.3 890,142.8"/><rect fill="var(--logo-mark)" x="763.1" y="79" width="45.1" height="20.8"/><path fill="var(--logo-ink)" d="M996.5,52.5c0,9.4-7.3,16.7-16.9,16.7c-9.5,0-17-7.3-17-16.7c0-9.2,7.5-16.5,17-16.5 C989.1,36,996.5,43.3,996.5,52.5z M966.8,52.5c0,7.3,5.4,13.2,12.9,13.2c7.2,0,12.6-5.8,12.6-13.1s-5.3-13.3-12.7-13.3 S966.8,45.2,966.8,52.5z M977,61.1h-3.8V44.6c1.5-0.3,3.6-0.5,6.3-0.5c3.1,0,4.5,0.5,5.7,1.2c0.9,0.7,1.6,2,1.6,3.6 c0,1.8-1.4,3.2-3.4,3.8V53c1.6,0.6,2.5,1.8,3,4c0.5,2.5,0.8,3.5,1.2,4.1h-4.1c-0.5-0.6-0.8-2.1-1.3-4c-0.3-1.8-1.3-2.6-3.4-2.6 H977V61.1L977,61.1z M977,51.8h1.8c2.1,0,3.8-0.7,3.8-2.4c0-1.5-1.1-2.5-3.5-2.5c-1,0-1.7,0.1-2.1,0.2V51.8z"/></g></svg>
+        <span class="brand__name">Learn</span>
+      </a>
+      <nav class="topnav" aria-label="Sections">
+        <a href="#paths">Paths</a>
+        <a href="#browse">Browse</a>
+        <a href="#involved">Specs &amp; groups</a>
+      </nav>
+      <div class="topbar__actions">
+        <button class="iconbtn" id="starsBtn" type="button" aria-label="Show my starred resources" title="My stars">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z"/></svg>
+          <span class="badge" id="starsCount" hidden>0</span>
+        </button>
+        <button class="iconbtn" id="themeBtn" type="button" aria-label="Switch light or dark theme" title="Theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        </button>
+        <a class="btn btn--ghost btn--sm hide-sm" href="https://github.com/riscv/learn#making-contributions" target="_blank" rel="noopener">Add a resource</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="app">
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__main">
+        <p class="eyebrow">RISC-V International · Community curated</p>
+        <h1>Learn <span class="gold">RISC-V</span></h1>
+        <p class="lede">Courses, books, tools, open cores, boards and papers, picked by the community and kept checked. Search everything, follow a path, star what you want to come back to.</p>
+        <div class="search" role="search">
+          <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Search {{COUNT}} resources: assembly, xv6, vector, FPGA, QEMU…" autocomplete="off" spellcheck="false" aria-label="Search resources">
+          <kbd class="search__kbd" aria-hidden="true">/</kbd>
+          <button class="askai askai--inline" type="button" data-ask="" aria-label="Ask AI about RISC-V">
+            <svg viewBox="0 0 56 48" aria-hidden="true"><g fill="currentColor"><rect x="1" y="17" width="41" height="25" rx="10"/><path d="M3.5 35 1.2 46.8 13 41Z"/></g><g class="askai__dots"><circle cx="11.5" cy="29.5" r="3.3"/><circle cx="21.5" cy="29.5" r="3.3"/><circle cx="31.5" cy="29.5" r="3.3"/></g><path fill="#F68728" d="M39.6 .5Q41.36 7.54 48.4 9.3 41.36 11.06 39.6 18.1 37.84 11.06 30.8 9.3 37.84 7.54 39.6.5ZM49.9 12.7Q51.08 17.42 55.8 18.6 51.08 19.78 49.9 24.5 48.72 19.78 44 18.6 48.72 17.42 49.9 12.7Z"/></svg>
+            <span>Ask AI</span>
+          </button>
+        </div>
+        <div class="hero__stats" id="stats"></div>
+        </div>
+        <aside class="fresh" aria-labelledby="fresh-h">
+          <h2 id="fresh-h">Recently added</h2>
+          <ol class="fresh__list" id="freshList"></ol>
+          <button type="button" class="linkbtn" id="freshAll">See everything, newest first →</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="wrap block" aria-labelledby="start-h">
+      <div class="block__head"><h2 id="start-h">Start with the official references</h2></div>
+      <div class="starthere" id="startHere"></div>
+    </section>
+
+    <section class="wrap block" id="paths" aria-labelledby="paths-h">
+      <div class="block__head">
+        <h2 id="paths-h">Learning paths</h2>
+        <p class="muted">Pick the path that matches what you want to do. Each step opens the resources it names.</p>
+      </div>
+      <div class="paths" id="pathsList"></div>
+    </section>
+
+    <section class="wrap block" id="browse" aria-labelledby="browse-h">
+      <div class="block__head block__head--row">
+        <h2 id="browse-h">Browse everything</h2>
+        <div class="resultline" id="resultLine" aria-live="polite"></div>
+      </div>
+      <div class="toolbar" id="toolbar">
+        <div class="search search--bar" role="search">
+          <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="q2" type="search" placeholder="Filter by title, author, topic…" autocomplete="off" spellcheck="false" aria-label="Filter resources">
+        </div>
+        <div class="tabs" id="sectionTabs" role="tablist" aria-label="Category"></div>
+        <div class="filters">
+          <div class="seg" id="levelSeg" role="group" aria-label="Level">
+            <button type="button" data-level="" aria-pressed="true">All levels</button>
+            <button type="button" data-level="Beginner" aria-pressed="false"><i class="dot dot--b"></i>Beginner</button>
+            <button type="button" data-level="Intermediate" aria-pressed="false"><i class="dot dot--i"></i>Intermediate</button>
+          </div>
+          <button type="button" class="chip chip--star" id="starFilter" aria-pressed="false">★ Starred <span id="starFilterCount">0</span></button>
+          <label class="sort">Sort
+            <select id="sort">
+              <option value="az">A to Z</option>
+              <option value="new">Recently added</option>
+              <option value="match">Best match</option>
+            </select>
+          </label>
+          <button type="button" class="linkbtn" id="clearAll" hidden>Clear filters</button>
+        </div>
+        <div class="tagrow" id="tagRow" aria-label="Topics"></div>
+      </div>
+      <div class="sharedbar" id="sharedBar" hidden></div>
+      <div class="grid" id="grid">{{FALLBACK}}</div>
+      <div class="empty" id="empty" hidden>
+        <p class="empty__title">Nothing matches yet.</p>
+        <p class="muted">Try fewer filters, or ask the assistant. If you know a great resource that belongs here, <a href="https://github.com/riscv/learn/issues/new/choose" target="_blank" rel="noopener">suggest it</a>.</p>
+        <button class="btn" type="button" id="emptyAsk">Ask AI instead</button>
+      </div>
+    </section>
+
+    <section class="wrap block" id="involved" aria-labelledby="inv-h">
+      <div class="block__head">
+        <h2 id="inv-h">From learning to contributing</h2>
+        <p class="muted">The specifications are written in the open by RISC-V International's technical groups, and every draft goes out for public review before ratification.</p>
+      </div>
+      <div class="involve">
+        <article class="panel">
+          <h3><span class="panel__ico">📐</span> Specifications</h3>
+          <ul class="linklist">
+            <li><a href="https://docs.riscv.org/" target="_blank" rel="noopener"><b>docs.riscv.org</b><span>The ISA manual and ratified specs as HTML</span></a></li>
+            <li><a href="https://riscv.org/specifications/ratified/" target="_blank" rel="noopener"><b>Ratified specifications</b><span>Every ratified spec and its history</span></a></li>
+            <li><a href="https://tech.riscv.org/isa-explorer/" target="_blank" rel="noopener"><b>ISA Explorer</b><span>Extensions, profiles, instructions, encodings</span></a></li>
+            <li><a href="https://tech.riscv.org/development/" target="_blank" rel="noopener"><b>Specification dashboard</b><span>What is in development and where it stands</span></a></li>
+          </ul>
+          <div class="ratified" id="ratified"></div>
+        </article>
+        <article class="panel panel--review">
+          <h3><span class="panel__ico">📝</span> Public review</h3>
+          <p class="muted small">Anyone can read a draft and comment before it is ratified. Reviews run for 30 days.</p>
+          <div id="reviews" class="reviews"><p class="muted small">Loading open reviews…</p></div>
+          <ul class="linklist">
+            <li><a href="https://tech.riscv.org/development/public-review/" target="_blank" rel="noopener"><b>All public reviews</b><span>Current and past, with RSS and calendar feeds</span></a></li>
+            <li><a href="https://groups.google.com/a/groups.riscv.org/g/isa-dev" target="_blank" rel="noopener"><b>isa-dev</b><span>Where public review comments are posted</span></a></li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3><span class="panel__ico">👥</span> Technical groups</h3>
+          <ul class="linklist">
+            <li><a href="https://riscv.atlassian.net/wiki/spaces/HOME/pages/16154847" target="_blank" rel="noopener"><b>Active groups</b><span>Committees, SIGs and Task Groups</span></a></li>
+            <li><a href="https://riscv.atlassian.net/wiki/spaces/HOME/pages/16154865" target="_blank" rel="noopener"><b>Technical meetings</b><span>When each group meets</span></a></li>
+            <li><a href="https://tech.riscv.org/calendar/" target="_blank" rel="noopener"><b>Tech calendar</b><span>All meetings in one calendar</span></a></li>
+            <li><a href="https://lists.riscv.org/g/sig-academia-training" target="_blank" rel="noopener"><b>Academia &amp; Training SIG</b><span>For educators and students</span></a></li>
+            <li><a href="https://riscv.org/specifications/contribute/" target="_blank" rel="noopener"><b>How to contribute</b><span>Join a group as a member</span></a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <div>
+        <p><b>Learn RISC-V</b> is built from <a href="https://github.com/riscv/learn">github.com/riscv/learn</a>. Every resource is one row in its README: <a href="https://github.com/riscv/learn#making-contributions">add yours</a>.</p>
+        <p class="muted small" id="stamp"></p>
+      </div>
+      <div class="footer__links small">
+        <a href="resources.json">JSON</a><a href="llms.txt">llms.txt</a><a href="https://github.com/riscv/learn/issues/new/choose">Report a problem</a><a href="https://riscv.org/">riscv.org</a>
+      </div>
+      <p class="muted small footer__legal">RISC-V is a registered trademark of RISC-V International. The list is CC0. AI summaries are generated and may be imperfect; the linked resource is the authority.</p>
+    </div>
+  </footer>
+
+  <dialog class="drawer" id="drawer" aria-labelledby="dTitle">
+    <div class="drawer__body" id="drawerBody"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script id="learn-data" type="application/json">{{DATA}}</script>
+  <script src="app.js?v={{VERSION}}" defer></script>
+</body>
+</html>

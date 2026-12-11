@@ -1,0 +1,54 @@
+name: Learn site (tech.riscv.org/learn)
+
+# Builds the page from README.md and publishes it to GitHub Pages, which
+# tech.riscv.org/learn/ serves. Pull requests only check that the README still
+# parses, so a malformed row is caught before it is merged.
+
+on:
+  push:
+    branches: [main]
+    paths: ['README.md', 'site/**', '.github/workflows/site.yml']
+  pull_request:
+    paths: ['README.md', 'site/**', '.github/workflows/site.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Check README parses
+        run: node site/build.mjs --check
+      - name: Tests
+        run: node --test site/tests/
+      - name: Build
+        run: node site/build.mjs
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site/dist
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
