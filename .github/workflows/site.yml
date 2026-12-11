@@ -30,7 +30,7 @@ jobs:
       - name: Check README parses
         run: node site/build.mjs --check
       - name: Tests
-        run: node --test site/tests/
+        run: node --test site/tests/*.test.mjs
       - name: Build
         run: node site/build.mjs
       - name: Upload Pages artifact

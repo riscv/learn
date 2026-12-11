@@ -6,7 +6,7 @@ The page is built from the repository's `README.md`, which stays the single sour
 |---|---|
 | `node site/build.mjs` | Writes `site/dist/` (index.html, app.js, styles.css, resources.json, llms.txt) |
 | `node site/build.mjs --check` | Validates the README parses (run on every PR) |
-| `node --test site/tests/` | Parser and build tests |
+| `node --test site/tests/*.test.mjs` | Parser and build tests |
 | `python3 site/scripts/summarize.py` | Fills missing "What you will learn" notes in `site/data/summaries.json` (Bedrock, facts-only, validated) |
 
 No dependencies. `.github/workflows/site.yml` builds on every push to `main` that touches the README or `site/`, and publishes to GitHub Pages.
