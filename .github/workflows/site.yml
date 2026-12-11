@@ -22,6 +22,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # AWS role for the AI summaries (main only)
     steps:
       - uses: actions/checkout@v7
         with:
@@ -33,6 +36,32 @@ jobs:
         run: node site/build.mjs --check
       - name: Tests
         run: node --test site/tests/*.test.mjs
+      # AI summaries: only on main, where the AWS role trusts this repository.
+      # Reuses the deployed summaries and asks Bedrock only about new or changed
+      # README rows. A failure here never blocks the deploy: those rows simply
+      # show their README description until the next run.
+      - name: Index rows for summaries
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: node site/build.mjs
+      - uses: actions/setup-python@v7
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        with:
+          python-version: '3.13'
+      - uses: aws-actions/configure-aws-credentials@v6
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.AWS_BEDROCK_ROLE_ARN != ''
+        id: aws
+        continue-on-error: true
+        with:
+          role-to-assume: ${{ vars.AWS_BEDROCK_ROLE_ARN }}
+          aws-region: us-east-1
+      - name: AI summaries for new or changed rows
+        if: steps.aws.outcome == 'success'
+        continue-on-error: true
+        env:
+          AWS_REGION: us-east-1
+        run: |
+          pip install --quiet boto3
+          python3 site/scripts/summarize.py --seed https://tech.riscv.org/learn/resources.json
       - name: Build
         run: node site/build.mjs
         env:

@@ -125,11 +125,30 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="list what would be summarized")
     ap.add_argument("--only", help="one resource id")
+    ap.add_argument(
+        "--seed",
+        help="URL of a deployed resources.json: its summaries are reused for rows whose hash still matches, "
+        "so CI only asks the model about new or changed rows",
+    )
     args = ap.parse_args()
 
     resources = json.load(open(RESOURCES))["resources"]
     store = json.load(open(STORE)) if os.path.exists(STORE) else {"items": {}}
     items = store.setdefault("items", {})
+
+    if args.seed:
+        current = {r["id"]: r["hash"] for r in resources}
+        try:
+            req = urllib.request.Request(args.seed, headers={"User-Agent": "learn-riscv-summaries"})
+            live = json.load(urllib.request.urlopen(req, timeout=20, context=ssl.create_default_context()))["resources"]
+            reused = 0
+            for r in live:
+                if r.get("summary") and r.get("hash") and current.get(r["id"]) == r["hash"] and items.get(r["id"], {}).get("hash") != r["hash"]:
+                    items[r["id"]] = {"hash": r["hash"], "summary": r["summary"], "model": "seed", "date": dt.date.today().isoformat()}
+                    reused += 1
+            print(f"seed: reused {reused} summaries from {args.seed}")
+        except Exception as e:  # noqa: BLE001 - first deploy, or the site is down
+            print(f"seed: not used ({e})")
 
     todo = [r for r in resources if (args.only in (None, r["id"])) and items.get(r["id"], {}).get("hash") != r["hash"]]
     print(f"{len(todo)} of {len(resources)} need a summary")

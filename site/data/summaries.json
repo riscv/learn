@@ -747,8 +747,8 @@
   "rcore-tutorial": {
    "date": "2026-12-11",
    "hash": "24b4e7f8329565fd",
-   "model": "claude-sonnet (initial import)",
-   "summary": "Walks through building an operating system for RISC-V in Rust, step by step, from bare metal to processes and file systems."
+   "model": "qwen.qwen3-next-80b-a3b",
+   "summary": "Builds an operating system for RISC-V in Rust, starting from bare metal through processes and file systems."
   },
   "renode": {
    "date": "2026-12-11",
@@ -771,8 +771,8 @@
   "ripes": {
    "date": "2026-12-11",
    "hash": "783c2a222cbe5d8d",
-   "model": "claude-sonnet (initial import)",
-   "summary": "Lets you edit assembly and watch single-cycle and pipelined RISC-V datapaths and caches in a graphical processor simulator."
+   "model": "qwen.qwen3-next-80b-a3b",
+   "summary": "Walks through single-cycle and pipelined RISC-V datapaths and caches using a graphical simulator and assembly editor."
   },
   "risc-v-ale": {
    "date": "2026-12-11",
