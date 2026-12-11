@@ -152,7 +152,7 @@
     const starred = stars.has(r.id);
     const main = r.links[0];
     return `<article class="card${starred ? ' is-starred' : ''}" data-id="${esc(r.id)}">
-      <div class="card__meta"><span>${sec.icon} ${esc(sec.label)}</span>${lvlBadge(r)}${r.summary ? '<span class="ai-flag" title="Has an AI summary">AI summary</span>' : ''}</div>
+      <div class="card__meta"><span>${sec.icon} ${esc(sec.label)}</span>${lvlBadge(r)}</div>
       <h3 class="card__title"><button type="button" data-open="${esc(r.id)}">${hl(r.name)}</button></h3>
       ${r.author ? `<div class="card__by">${hl(r.author)}</div>` : ''}
       <p class="card__desc">${hl(descOf(r))}</p>
@@ -167,17 +167,15 @@
     </article>`;
   }
 
-  function renderTabs() {
+  function renderControls() {
     const pool = filtered({ ignoreSection: true });
     const counts = {};
     pool.forEach((r) => (counts[r.section] = (counts[r.section] || 0) + 1));
-    const tabs = [{ id: 'all', label: 'All', icon: '✦' }, ...DATA.sections];
-    $('#sectionTabs').innerHTML = tabs
-      .map((s) => {
-        const n = s.id === 'all' ? pool.length : counts[s.id] || 0;
-        return `<button class="tab" role="tab" type="button" data-section="${s.id}" aria-selected="${state.section === s.id}">${s.icon} ${esc(s.label)} <small>${n}</small></button>`;
-      })
-      .join('');
+    $('#secSel').innerHTML =
+      `<option value="all">All categories (${pool.length})</option>` +
+      DATA.sections.map((s) => `<option value="${s.id}">${esc(s.label)} (${counts[s.id] || 0})</option>`).join('');
+    $('#secSel').value = state.section;
+    $('#lvlSel').value = state.level;
   }
 
   function renderTags() {
@@ -187,10 +185,26 @@
     for (const t of state.tags) counts[t] = counts[t] || 0;
     const tags = Object.entries(counts)
       .filter(([t, n]) => n > 0 || state.tags.has(t))
-      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-    $('#tagRow').innerHTML = tags
-      .map(([t, n]) => `<button type="button" class="tag" data-tag="${esc(t)}" aria-pressed="${state.tags.has(t)}">${esc(t)} <small>${n}</small></button>`)
+      .sort((a, b) => a[0].localeCompare(b[0]));
+    $('#topicList').innerHTML = tags
+      .map(([t, n]) => `<button type="button" class="opt" data-tag="${esc(t)}" aria-pressed="${state.tags.has(t)}"><i></i>${esc(t)}<small>${n}</small></button>`)
       .join('');
+    const tc = $('#topicCount');
+    tc.hidden = !state.tags.size;
+    tc.textContent = state.tags.size;
+  }
+
+  function renderActive() {
+    const chips = [];
+    const x = (label, attr) => `<button type="button" class="achip" ${attr} aria-label="Remove filter ${esc(label)}">${esc(label)}<span aria-hidden="true">×</span></button>`;
+    if (state.q) chips.push(x(`“${state.q}”`, 'data-clear="q"'));
+    if (state.section !== 'all') chips.push(x(sectionOf[state.section].label, 'data-clear="section"'));
+    if (state.level) chips.push(x(state.level, 'data-clear="level"'));
+    for (const t of state.tags) chips.push(x(t, `data-tag="${esc(t)}"`));
+    if (state.starred) chips.push(x('Starred', 'data-clear="starred"'));
+    const row = $('#activeRow');
+    row.hidden = !chips.length;
+    row.innerHTML = chips.join('') + (chips.length > 1 ? '<button type="button" class="linkbtn" data-clear="all">Clear all</button>' : '');
   }
 
   function render() {
@@ -199,12 +213,11 @@
     $('#empty').hidden = list.length > 0;
     const active = state.q || state.section !== 'all' || state.level || state.tags.size || state.starred;
     $('#resultLine').textContent = `${list.length} of ${R.length} resources`;
-    $('#clearAll').hidden = !active;
     $('#starFilter').setAttribute('aria-pressed', String(state.starred));
-    document.querySelectorAll('#levelSeg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.level === state.level)));
     $('#sort').value = state.sort;
-    renderTabs();
+    renderControls();
     renderTags();
+    renderActive();
     renderShared();
     syncUrl(currentOpen);
   }
@@ -516,8 +529,12 @@
       render();
       return $('#browse').scrollIntoView({ behavior: 'smooth' });
     }
-    if (d.level !== undefined && t.closest('#levelSeg')) {
-      state.level = d.level;
+    if (d.clear) {
+      if (d.clear === 'q' || d.clear === 'all') { state.q = ''; q.value = q2.value = ''; }
+      if (d.clear === 'section' || d.clear === 'all') state.section = 'all';
+      if (d.clear === 'level' || d.clear === 'all') state.level = '';
+      if (d.clear === 'starred' || d.clear === 'all') state.starred = false;
+      if (d.clear === 'all') state.tags = new Set();
       return render();
     }
     if (t.classList.contains('card') && !e.target.closest('a')) return openDrawer(t.dataset.id);
@@ -542,11 +559,18 @@
     state.sort = e.target.value;
     render();
   });
-  $('#clearAll').addEventListener('click', () => {
-    Object.assign(state, { q: '', section: 'all', level: '', tags: new Set(), starred: false });
-    q.value = q2.value = '';
+  $('#secSel').addEventListener('change', (e) => {
+    state.section = e.target.value;
     render();
   });
+  $('#lvlSel').addEventListener('change', (e) => {
+    state.level = e.target.value;
+    render();
+  });
+  // Topics menu: close on outside click or Escape.
+  const pop = $('#topicPop');
+  document.addEventListener('click', (e) => { if (pop.open && !e.composedPath().includes(pop)) pop.open = false; });
+  pop.addEventListener('keydown', (e) => { if (e.key === 'Escape') { pop.open = false; pop.querySelector('summary').focus(); } });
   $('#freshAll').addEventListener('click', () => {
     Object.assign(state, { section: 'all', sort: 'new' });
     render();

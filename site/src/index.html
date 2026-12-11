@@ -123,28 +123,27 @@
         <div class="resultline" id="resultLine" aria-live="polite"></div>
       </div>
       <div class="toolbar" id="toolbar">
-        <div class="search search--bar" role="search">
-          <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-          <input id="q2" type="search" placeholder="Filter by title, author, topic…" autocomplete="off" spellcheck="false" aria-label="Filter resources">
-        </div>
-        <div class="tabs" id="sectionTabs" role="tablist" aria-label="Category"></div>
-        <div class="filters">
-          <div class="seg" id="levelSeg" role="group" aria-label="Level">
-            <button type="button" data-level="" aria-pressed="true">All levels</button>
-            <button type="button" data-level="Beginner" aria-pressed="false"><i class="dot dot--b"></i>Beginner</button>
-            <button type="button" data-level="Intermediate" aria-pressed="false"><i class="dot dot--i"></i>Intermediate</button>
+        <div class="tb">
+          <div class="search search--bar" role="search">
+            <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input id="q2" type="search" placeholder="Filter by title, author, topic…" autocomplete="off" spellcheck="false" aria-label="Filter resources">
           </div>
-          <button type="button" class="chip chip--star" id="starFilter" aria-pressed="false">★ Starred <span id="starFilterCount">0</span></button>
-          <label class="sort">Sort
-            <select id="sort">
-              <option value="az">A to Z</option>
-              <option value="new">Recently added</option>
-              <option value="match">Best match</option>
-            </select>
-          </label>
-          <button type="button" class="linkbtn" id="clearAll" hidden>Clear filters</button>
+          <label class="ctl"><span class="sr">Category</span><select id="secSel"></select></label>
+          <label class="ctl"><span class="sr">Level</span><select id="lvlSel">
+            <option value="">Any level</option><option value="Beginner">Beginner</option><option value="Intermediate">Intermediate</option>
+          </select></label>
+          <details class="pop" id="topicPop">
+            <summary class="ctl ctl--btn">Topics<b id="topicCount" hidden></b></summary>
+            <div class="pop__panel" role="group" aria-label="Topics">
+              <div class="pop__list" id="topicList"></div>
+            </div>
+          </details>
+          <button type="button" class="ctl ctl--btn ctl--star" id="starFilter" aria-pressed="false">★ <span>Starred</span> <b id="starFilterCount">0</b></button>
+          <label class="ctl"><span class="sr">Sort</span><select id="sort">
+            <option value="az">A to Z</option><option value="new">Newest</option><option value="match">Best match</option>
+          </select></label>
         </div>
-        <div class="tagrow" id="tagRow" aria-label="Topics"></div>
+        <div class="active" id="activeRow" hidden></div>
       </div>
       <div class="sharedbar" id="sharedBar" hidden></div>
       <div class="grid" id="grid">{{FALLBACK}}</div>
