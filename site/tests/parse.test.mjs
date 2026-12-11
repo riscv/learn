@@ -78,9 +78,11 @@ test('build --check passes and the built page cannot be broken out of', () => {
   assert.ok(!/\{\{[A-Z]+\}\}/.test(html), 'unfilled template placeholder');
 });
 
-test('every card text fits in three lines (100 characters)', () => {
+test('short card texts fit in three lines (100 characters)', () => {
+  // A long README description without a short text is allowed: the build notes
+  // it, the card clamps it, and the main-branch workflow writes one with Bedrock.
   execFileSync(process.execPath, [join(root, 'site', 'build.mjs')], { stdio: 'pipe' });
   const built = JSON.parse(readFileSync(join(root, 'site', 'dist', 'resources.json'), 'utf8')).resources;
-  const long = built.filter((r) => (r.short || r.description || '').length > 100).map((r) => r.id);
+  const long = built.filter((r) => r.short && r.short.length > 100).map((r) => r.id);
   assert.deepEqual(long, []);
 });

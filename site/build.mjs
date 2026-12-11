@@ -52,6 +52,8 @@ const sourceHash = (r) =>
     .update(JSON.stringify([r.name, r.author, r.description, r.links.map((l) => l.url)]))
     .digest('hex')
     .slice(0, 16);
+// Short card text depends only on the description, so a link fix keeps it.
+const descHash = (r) => createHash('sha256').update(r.description || '').digest('hex').slice(0, 16);
 let withSummary = 0;
 // Short card text for long README descriptions (site/data/card-text.json); the
 // full description still shows in the details panel. Dropped once the row changes.
@@ -74,8 +76,9 @@ for (const r of data.resources) {
 }
 for (const r of data.resources) {
   r.hash = sourceHash(r);
+  r.descHash = descHash(r);
   const c = cardText[r.id];
-  if (c && c.hash === r.hash && c.text) r.short = c.text;
+  if (c && c.hash === r.descHash && c.text) r.short = c.text;
   else if ((r.description || '').length > CARD_MAX) longNoShort.push(r.id);
   const s = summaries.items?.[r.id];
   if (s && s.hash === r.hash && s.summary) {
@@ -102,7 +105,7 @@ console.log(
 );
 // A warning, not a failure: a long new row still builds, and the card clamps it.
 if (longNoShort.length)
-  console.warn(`  note: ${longNoShort.length} description(s) over ${CARD_MAX} characters have no short card text in site/data/card-text.json: ${longNoShort.join(', ')}`);
+  console.warn(`  note: ${longNoShort.length} description(s) over ${CARD_MAX} characters have no short card text yet (the main-branch workflow writes one): ${longNoShort.join(', ')}`);
 if (problems.length) {
   console.error(problems.map((p) => `  ! ${p}`).join('\n'));
   process.exit(1);
