@@ -499,3 +499,19 @@ mark { background: var(--gold-dim); color: inherit; border-radius: 3px; padding:
 .btn--cta { background: var(--cta); border-color: var(--cta); color: var(--cta-ink); font-weight: 700; white-space: nowrap; }
 .btn--cta:hover { background: var(--cta-hover); border-color: var(--cta-hover); color: var(--cta-ink); }
 .btn--cta:focus-visible { outline: 2px solid var(--cta); outline-offset: 2px; }
+
+/* Hero search drop-down: best matches, Ask AI, See all. */
+.searchwrap { position: relative; max-width: 760px; }
+.suggest {
+  position: absolute; top: calc(100% + 8px); left: 0; right: 0; z-index: 45; padding: 6px;
+  background: var(--surface); border: 1px solid var(--border-2); border-radius: 14px; box-shadow: var(--shadow);
+}
+.sug { display: flex; align-items: baseline; gap: 10px; padding: 9px 12px; border-radius: 9px; cursor: pointer; }
+.sug b { font-weight: 600; font-size: 14.5px; color: var(--text); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sug span { margin-left: auto; flex: none; font: 500 11.5px 'JetBrains Mono', monospace; color: var(--text-3); white-space: nowrap; }
+.sug:hover, .sug.is-active { background: var(--tint-2); }
+.sug--ask { align-items: center; border-top: 1px solid var(--border); margin-top: 4px; padding-top: 11px; border-radius: 0 0 9px 9px; }
+.sug--ask svg { width: 22px; height: 19px; flex: none; color: var(--blue); }
+.sug--ask .askai__dots { fill: var(--surface); }
+.sug--all b { color: var(--gold); }
+.sug__none { margin: 6px 12px 8px; color: var(--text-3); font-size: 14px; }

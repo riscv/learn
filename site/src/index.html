@@ -86,14 +86,17 @@
         <p class="eyebrow">RISC-V International · Community curated</p>
         <h1>Learn <span class="gold">RISC-V</span></h1>
         <p class="lede">Courses, books, tools, open cores, boards and papers, picked by the community and kept checked. Search everything, follow a path, star what you want to come back to.</p>
+        <div class="searchwrap">
         <div class="search" role="search">
           <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-          <input id="q" type="search" placeholder="Search {{COUNT}} resources: assembly, xv6, vector, FPGA, QEMU…" autocomplete="off" spellcheck="false" aria-label="Search resources">
+          <input id="q" type="search" role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list" placeholder="Search {{COUNT}} resources: assembly, xv6, vector, FPGA, QEMU…" autocomplete="off" spellcheck="false" aria-label="Search resources">
           <kbd class="search__kbd" aria-hidden="true">/</kbd>
           <button class="askai askai--inline" type="button" data-ask="" aria-label="Ask AI about RISC-V">
             <svg viewBox="0 0 56 48" aria-hidden="true"><g fill="currentColor"><rect x="1" y="17" width="41" height="25" rx="10"/><path d="M3.5 35 1.2 46.8 13 41Z"/></g><g class="askai__dots"><circle cx="11.5" cy="29.5" r="3.3"/><circle cx="21.5" cy="29.5" r="3.3"/><circle cx="31.5" cy="29.5" r="3.3"/></g><path fill="#F68728" d="M39.6 .5Q41.36 7.54 48.4 9.3 41.36 11.06 39.6 18.1 37.84 11.06 30.8 9.3 37.84 7.54 39.6.5ZM49.9 12.7Q51.08 17.42 55.8 18.6 51.08 19.78 49.9 24.5 48.72 19.78 44 18.6 48.72 17.42 49.9 12.7Z"/></svg>
             <span>Ask AI</span>
           </button>
+        </div>
+          <div class="suggest" id="suggest" role="listbox" aria-label="Matching resources" hidden></div>
         </div>
         <div class="hero__stats" id="stats"></div>
         </div>

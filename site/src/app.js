@@ -470,9 +470,8 @@
   }
 
   // ---- Events ----------------------------------------------------------------
-  // Two search boxes, one query: the hero box invites, the toolbar box sits
-  // over the results. Typing in the hero moves to the toolbar box so the
-  // results are on screen while the visitor types.
+  // Two search boxes, one query: the hero box invites (with a drop-down of
+  // matches), the toolbar box sits over the results.
   const q = $('#q');
   const q2 = $('#q2');
   q.value = q2.value = state.q;
@@ -488,21 +487,88 @@
       render();
     }, 90);
   }
+  // The hero box stays where it is while the visitor types: a drop-down
+  // under it shows the best matches, an "Ask AI" line and "See all results".
+  // Only choosing "See all" (or Enter) moves the page to the results.
+  const sug = $('#suggest');
+  let sugItems = [];
+  let sugActive = -1;
+  function closeSuggest() {
+    sug.hidden = true;
+    q.setAttribute('aria-expanded', 'false');
+    q.removeAttribute('aria-activedescendant');
+    sugActive = -1;
+  }
+  function renderSuggest() {
+    const text = q.value.trim();
+    if (!text || document.activeElement !== q) return closeSuggest();
+    const ts = fold(text).split(/\s+/).filter(Boolean);
+    const all = idx.map((e) => ({ r: e.r, s: score(e, ts) })).filter((x) => x.s > 0);
+    const top = all.sort((a, b) => b.s - a.s || a.r.name.localeCompare(b.r.name)).slice(0, 6).map((x) => x.r);
+    sugItems = [
+      ...top.map((r) => ({ kind: 'open', id: r.id })),
+      ...(kapaReady() || !kapaGaveUp ? [{ kind: 'ask' }] : []),
+      { kind: 'all' },
+    ];
+    const row = (it, i) => {
+      const cls = `sug${i === sugActive ? ' is-active' : ''}`;
+      if (it.kind === 'open') {
+        const r = byId.get(it.id);
+        return `<div class="${cls}" id="sug-${i}" role="option" data-i="${i}"><b>${hl(r.name)}</b><span>${esc(sectionOf[r.section].label)}${r.level ? ' · ' + r.level : ''}</span></div>`;
+      }
+      if (it.kind === 'ask')
+        return `<div class="${cls} sug--ask" id="sug-${i}" role="option" data-i="${i}">${askGlyph}<b>Ask AI about “${esc(text)}”</b></div>`;
+      return `<div class="${cls} sug--all" id="sug-${i}" role="option" data-i="${i}"><b>${all.length ? `See all ${all.length} result${all.length === 1 ? '' : 's'}` : 'No matching resources'}</b><span>→</span></div>`;
+    };
+    sug.innerHTML = (top.length ? '' : '<p class="sug__none">Nothing in the list matches yet.</p>') + sugItems.map(row).join('');
+    sug.hidden = false;
+    q.setAttribute('aria-expanded', 'true');
+    if (sugActive >= 0) q.setAttribute('aria-activedescendant', `sug-${sugActive}`);
+    else q.removeAttribute('aria-activedescendant');
+  }
+  function chooseSuggest(i) {
+    const it = sugItems[i];
+    if (!it) return;
+    closeSuggest();
+    if (it.kind === 'open') return openDrawer(it.id);
+    if (it.kind === 'ask') return ask();
+    $('#browse').scrollIntoView({ behavior: 'smooth' });
+  }
   q.addEventListener('input', () => {
     onQuery(q);
-    if (q.value) {
-      $('#browse').scrollIntoView({ behavior: 'instant' });
-      q2.focus({ preventScroll: true });
-      const n = q2.value.length;
-      q2.setSelectionRange(n, n);
-    }
+    sugActive = -1;
+    renderSuggest();
   });
+  q.addEventListener('focus', renderSuggest);
+  q.addEventListener('blur', () => setTimeout(closeSuggest, 150));
   q2.addEventListener('input', () => onQuery(q2));
   q.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter') {
+    const n = sugItems.length;
+    if (e.key === 'ArrowDown' && !sug.hidden) {
       e.preventDefault();
-      $('#browse').scrollIntoView({ behavior: 'smooth' });
+      sugActive = (sugActive + 1) % n;
+      renderSuggest();
+    } else if (e.key === 'ArrowUp' && !sug.hidden) {
+      e.preventDefault();
+      sugActive = (sugActive - 1 + n) % n;
+      renderSuggest();
+    } else if (e.key === 'Escape') {
+      closeSuggest();
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      if (sugActive >= 0 && !sug.hidden) chooseSuggest(sugActive);
+      else {
+        closeSuggest();
+        $('#browse').scrollIntoView({ behavior: 'smooth' });
+      }
     }
+  });
+  // mousedown, not click: it fires before the input's blur closes the list.
+  sug.addEventListener('mousedown', (e) => {
+    const el = e.target.closest('[data-i]');
+    if (!el) return;
+    e.preventDefault();
+    chooseSuggest(Number(el.dataset.i));
   });
   document.addEventListener('keydown', (e) => {
     if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName) && !drawer.open) {
