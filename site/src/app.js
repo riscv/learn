@@ -142,6 +142,11 @@
   // ---- Rendering -------------------------------------------------------------
   const lvlBadge = (r) =>
     r.level ? `<span class="lvl"><i class="dot ${r.level === 'Beginner' ? 'dot--b' : 'dot--i'}"></i>${r.level}</span>` : '';
+  // "A, B, C and D" on a card reads "A et al."; the details panel keeps every name.
+  const shortAuthor = (a) => {
+    const names = a.split(/\s*,\s*|\s+and\s+/).filter(Boolean);
+    return names.length > 2 ? `${names[0]} et al.` : a;
+  };
   const descOf = (r) =>
     r.description ||
     (r.hardware ? [r.hardware.soc, r.hardware.core, r.hardware.frequency].filter(Boolean).join(' · ') : '') ||
@@ -154,8 +159,8 @@
     return `<article class="card${starred ? ' is-starred' : ''}" data-id="${esc(r.id)}">
       <div class="card__meta"><span>${sec.icon} ${esc(sec.label)}</span>${lvlBadge(r)}</div>
       <h3 class="card__title"><button type="button" data-open="${esc(r.id)}">${hl(r.name)}</button></h3>
-      ${r.author || r.added ? `<div class="card__by">${r.author ? hl(r.author) : ''}${r.author && r.added ? ' · ' : ''}${r.added ? `<time class="card__date" datetime="${esc(r.added)}">Added ${esc(r.added)}</time>` : ''}</div>` : ''}
-      <p class="card__desc">${hl(descOf(r))}</p>
+      ${r.author || r.added ? `<div class="card__by">${r.author ? hl(shortAuthor(r.author)) : ''}${r.added ? `${r.author ? ' ' : ''}<time class="card__date" datetime="${esc(r.added)}">${r.author ? '· ' : ''}Added ${esc(r.added)}</time>` : ''}</div>` : ''}
+      <p class="card__desc">${hl(r.short || descOf(r))}</p>
       <div class="card__tags">${r.tags.slice(0, 4).map((t) => `<span class="mini">${esc(t)}</span>`).join('')}</div>
       <div class="card__foot">
         ${main ? `<a class="open" href="${esc(main.url)}" target="_blank" rel="noopener" data-track="open"><span>${esc(main.label.length > 16 ? 'Open' : main.label)}</span>${I.ext}</a>` : ''}

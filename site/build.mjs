@@ -38,6 +38,12 @@ const sourceHash = (r) =>
     .digest('hex')
     .slice(0, 16);
 let withSummary = 0;
+// Short card text for long README descriptions (site/data/card-text.json); the
+// full description still shows in the details panel. Dropped once the row changes.
+const cardPath = join(here, 'data', 'card-text.json');
+const cardText = existsSync(cardPath) ? JSON.parse(readFileSync(cardPath, 'utf8')).items || {} : {};
+const CARD_MAX = 100;
+const longNoShort = [];
 // Rows in tables without a "Date Added" column get the date the row first
 // appeared in README.md's git history (needs a full clone; skipped otherwise).
 const firstSeen = (needle) => {
@@ -53,6 +59,9 @@ for (const r of data.resources) {
 }
 for (const r of data.resources) {
   r.hash = sourceHash(r);
+  const c = cardText[r.id];
+  if (c && c.hash === r.hash && c.text) r.short = c.text;
+  else if ((r.description || '').length > CARD_MAX) longNoShort.push(r.id);
   const s = summaries.items?.[r.id];
   if (s && s.hash === r.hash && s.summary) {
     r.summary = s.summary;
@@ -76,6 +85,9 @@ if (data.resources.length < 100) problems.push(`only ${data.resources.length} re
 console.log(
   `parsed ${data.resources.length} resources, ${data.paths.length} paths, ${data.startHere.length} start-here links; ${withSummary} AI summaries current`,
 );
+// A warning, not a failure: a long new row still builds, and the card clamps it.
+if (longNoShort.length)
+  console.warn(`  note: ${longNoShort.length} description(s) over ${CARD_MAX} characters have no short card text in site/data/card-text.json: ${longNoShort.join(', ')}`);
 if (problems.length) {
   console.error(problems.map((p) => `  ! ${p}`).join('\n'));
   process.exit(1);
