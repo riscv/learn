@@ -34,6 +34,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE)
 RESOURCES = os.path.join(SITE, "dist", "resources.json")
 STORE = os.path.join(SITE, "data", "summaries.json")
+CARD_STORE = os.path.join(SITE, "data", "card-text.json")
+CARD_MAX = 100
 MODEL = os.environ.get("SUMMARY_MODEL", "qwen.qwen3-next-80b-a3b")
 
 PROMPT = """You write one short "What you will learn" note for a RISC-V learning resource.
@@ -51,6 +53,15 @@ No praise words. Never use an em dash.
 Reply with the note only.
 
 {facts}"""
+
+SHORT_PROMPT = """Shorten this description of a RISC-V learning resource to at most 95 characters
+for a small card. Keep only facts that are in it; drop details rather than invent or
+generalise. Plain and neutral, no praise words, no em dash, no quotes around the answer.
+Do not start with the resource's name; the card already shows it.
+Reply with the shortened text only.
+
+Name: {name}
+Description: {desc}"""
 
 HYPE = re.compile(
     r"\b(great|best|excellent|comprehensive|powerful|must[- ]have|perfect|ideal|amazing|"
@@ -112,6 +123,34 @@ def validate(text, f):
     return None
 
 
+def validate_short(text, desc, name=""):
+    t = text.strip()
+    if name and t.lower().startswith(name.lower()):
+        return "starts with name"
+    if not t or len(t) > CARD_MAX:
+        return "length"
+    if "\u2014" in t or " \u2013 " in t:
+        return "em dash"
+    if HYPE.search(t):
+        return "hype word"
+    for num in re.findall(r"\d+(?:\.\d+)?", t):
+        if num not in desc:
+            return f"number {num} not in description"
+    return None
+
+
+def ask_short(client, r):
+    resp = client.converse(
+        modelId=MODEL,
+        messages=[{"role": "user", "content": [{"text": SHORT_PROMPT.format(name=r["name"], desc=r["description"])}]}],
+        inferenceConfig={"maxTokens": 80, "temperature": 0.2},
+    )
+    t = resp["output"]["message"]["content"][0]["text"].strip().strip('"')
+    # Models like to echo "Name: ..."; the card already shows the name.
+    prefix = r["name"] + ":"
+    return t[len(prefix):].strip() if t.lower().startswith(prefix.lower()) else t
+
+
 def ask(client, f):
     resp = client.converse(
         modelId=MODEL,
@@ -135,6 +174,8 @@ def main():
     resources = json.load(open(RESOURCES))["resources"]
     store = json.load(open(STORE)) if os.path.exists(STORE) else {"items": {}}
     items = store.setdefault("items", {})
+    card_store = json.load(open(CARD_STORE)) if os.path.exists(CARD_STORE) else {"items": {}}
+    cards = card_store.setdefault("items", {})
 
     if args.seed:
         current = {r["id"]: r["hash"] for r in resources}
@@ -146,13 +187,25 @@ def main():
                 if r.get("summary") and r.get("hash") and current.get(r["id"]) == r["hash"] and items.get(r["id"], {}).get("hash") != r["hash"]:
                     items[r["id"]] = {"hash": r["hash"], "summary": r["summary"], "model": "seed", "date": dt.date.today().isoformat()}
                     reused += 1
-            print(f"seed: reused {reused} summaries from {args.seed}")
+            cur_desc = {r["id"]: r.get("descHash") for r in resources}
+            reused_cards = 0
+            for r in live:
+                if r.get("short") and r.get("descHash") and cur_desc.get(r["id"]) == r["descHash"] and cards.get(r["id"], {}).get("hash") != r["descHash"]:
+                    cards[r["id"]] = {"hash": r["descHash"], "text": r["short"]}
+                    reused_cards += 1
+            print(f"seed: reused {reused} summaries and {reused_cards} card texts from {args.seed}")
         except Exception as e:  # noqa: BLE001 - first deploy, or the site is down
             print(f"seed: not used ({e})")
 
     todo = [r for r in resources if (args.only in (None, r["id"])) and items.get(r["id"], {}).get("hash") != r["hash"]]
-    print(f"{len(todo)} of {len(resources)} need a summary")
-    if args.dry_run or not todo:
+    todo_short = [
+        r for r in resources
+        if (args.only in (None, r["id"])) and len(r.get("description") or "") > CARD_MAX and cards.get(r["id"], {}).get("hash") != r.get("descHash")
+    ]
+    print(f"{len(todo)} of {len(resources)} need a summary, {len(todo_short)} need a short card text")
+    if args.dry_run or not (todo or todo_short):
+        if not args.dry_run:
+            save(store, items, card_store, cards, resources)
         return
 
     import boto3  # only needed when there is work to do
@@ -177,13 +230,36 @@ def main():
             items[r["id"]] = {"hash": r["hash"], "summary": text, "model": MODEL, "date": dt.date.today().isoformat()}
             stored += 1
 
-    # Drop summaries for resources that left the README.
+    def work_short(r):
+        try:
+            text = ask_short(client, r)
+        except Exception as e:  # noqa: BLE001
+            return r, None, f"error {e}"
+        return r, text, validate_short(text, r["description"], r["name"])
+
+    short_ok = short_bad = 0
+    with cf.ThreadPoolExecutor(6) as ex:
+        for r, text, why in ex.map(work_short, todo_short):
+            if why:
+                short_bad += 1
+                print(f"  card text rejected {r['id']}: {why}", file=sys.stderr)
+                continue
+            cards[r["id"]] = {"hash": r["descHash"], "text": text.strip()}
+            short_ok += 1
+
+    save(store, items, card_store, cards, resources)
+    print(f"stored {stored} summaries ({rejected} rejected), {short_ok} card texts ({short_bad} rejected)")
+
+
+def save(store, items, card_store, cards, resources):
+    # Drop entries for resources that left the README.
     live = {r["id"] for r in resources}
-    for k in [k for k in items if k not in live]:
-        del items[k]
+    for d in (items, cards):
+        for k in [k for k in d if k not in live]:
+            del d[k]
     store["note"] = "Generated by site/scripts/summarize.py. Edit a summary here by hand if needed; keep its hash."
     json.dump(store, open(STORE, "w"), indent=1, ensure_ascii=False, sort_keys=True)
-    print(f"stored {stored}, rejected {rejected}")
+    json.dump(card_store, open(CARD_STORE, "w"), indent=1, ensure_ascii=False, sort_keys=True)
 
 
 if __name__ == "__main__":
