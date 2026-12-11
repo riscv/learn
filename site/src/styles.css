@@ -187,7 +187,6 @@ button { font: inherit; color: inherit; }
 
 /* ---- Hero -------------------------------------------------------------- */
 .hero { background: var(--hero-glow); border-bottom: 1px solid var(--border); padding: 56px 0 36px; }
-.eyebrow { font: 500 12px/1 'JetBrains Mono', monospace; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-3); margin: 0 0 14px; }
 .hero h1 { font-size: clamp(36px, 6vw, 60px); line-height: 1.02; margin: 0; letter-spacing: -0.03em; font-weight: 800; }
 .lede { max-width: 680px; font-size: clamp(15px, 2vw, 18px); color: var(--text-2); margin: 16px 0 26px; }
 .search {
