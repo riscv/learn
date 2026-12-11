@@ -430,6 +430,34 @@
     window.Kapa.open(query ? { mode: 'ai', query, submit: Boolean(r) } : { mode: 'ai' });
   }
 
+  // ---- GitHub stars in the header: built-in count, refreshed at most hourly -----
+  (function () {
+    const el = $('#ghStars');
+    const show = (n) => {
+      const short = n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, '')}k` : String(n);
+      $('#ghStarsN').textContent = short;
+      el.dataset.count = n;
+      el.setAttribute('aria-label', `riscv/learn on GitHub, ${n.toLocaleString('en')} stars`);
+      el.title = `${n.toLocaleString('en')} stars. Star riscv/learn on GitHub`;
+    };
+    if (Number(el.dataset.count)) show(Number(el.dataset.count));
+    const KEY = 'riscv-learn-ghstars';
+    try {
+      const c = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (c && Date.now() - c.t < 3600e3) return show(c.n);
+    } catch (e) {}
+    fetch('https://api.github.com/repos/riscv/learn')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (!d || typeof d.stargazers_count !== 'number') return;
+        show(d.stargazers_count);
+        try {
+          localStorage.setItem(KEY, JSON.stringify({ n: d.stargazers_count, t: Date.now() }));
+        } catch (e) {}
+      })
+      .catch(() => {});
+  })();
+
   // ---- Live: public reviews and ratifications ---------------------------------
   const DEV = 'https://tech.riscv.org/development/';
   fetch(DEV + 'public-reviews.json')

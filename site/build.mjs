@@ -20,6 +20,21 @@ const out = join(here, 'dist');
 const SITE_URL = 'https://tech.riscv.org/learn/';
 const check = process.argv.includes('--check');
 
+// GitHub star count for the header, fetched at build time (the page refreshes
+// it live too). Offline or rate-limited builds just show the pill without a number.
+const shortCount = (n) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, '')}k` : String(n));
+let ghStars = null;
+if (!check) {
+  try {
+    const headers = { 'User-Agent': 'learn-site-build', Accept: 'application/vnd.github+json' };
+    if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+    const res = await fetch('https://api.github.com/repos/riscv/learn', { headers, signal: AbortSignal.timeout(8000) });
+    if (res.ok) ghStars = (await res.json()).stargazers_count ?? null;
+  } catch {
+    /* keep null */
+  }
+}
+
 const esc = (s) =>
   String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
@@ -143,6 +158,8 @@ const html = tpl
   .replaceAll('{{SITE_URL}}', SITE_URL)
   .replaceAll('{{COUNT}}', String(data.resources.length))
   .replaceAll('{{VERSION}}', version)
+    .replaceAll('{{GH_STARS}}', ghStars == null ? '' : String(ghStars))
+    .replaceAll('{{GH_STARS_SHORT}}', ghStars == null ? '' : shortCount(ghStars))
   .replace('{{FALLBACK}}', fallback)
   // JSON inside <script>: neutralise "</" so a description can never close it.
   .replace('{{DATA}}', JSON.stringify(payload).replace(/<\//g, '<\\/'));

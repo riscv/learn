@@ -35,6 +35,8 @@ jobs:
         run: node --test site/tests/*.test.mjs
       - name: Build
         run: node site/build.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }} # only to read the repo's star count
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
