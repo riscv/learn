@@ -249,8 +249,9 @@
     const counts = { paths: DATA.paths.length, sections: DATA.sections.length };
     const stampDate = (DATA.stamp || '').match(/\d{4}-\d{2}-\d{2}/);
     $('#stats').innerHTML =
-      `<span><b>${R.length}</b> resources</span><span><b>${counts.sections}</b> categories</span><span><b>${counts.paths}</b> learning paths</span>` +
-      (stampDate ? `<span>links checked <b>${stampDate[0]}</b></span>` : '');
+      `<a href="#browse" data-browse-all><b>${R.length}</b> resources</a><a href="#browse" data-browse-all><b>${counts.sections}</b> categories</a><a href="#paths"><b>${counts.paths}</b> learning paths</a>` +
+      (stampDate ? `<span>links checked <b>${stampDate[0]}</b></span>` : '') +
+      `<a class="hero__all" href="#browse" data-browse-all>Browse everything →</a>`;
     {
       // The README stamp reads "Links last verified: DATE — OK: n, ...": keep it, minus the em dash.
       const st = (DATA.stamp || '').replace(/\s*\u2014\s*/g, ' · ');
@@ -675,6 +676,15 @@
   const pop = $('#topicPop');
   document.addEventListener('click', (e) => { if (pop.open && !e.composedPath().includes(pop)) pop.open = false; });
   pop.addEventListener('keydown', (e) => { if (e.key === 'Escape') { pop.open = false; pop.querySelector('summary').focus(); } });
+  // "Browse everything": the whole list, no filters, then scroll to it.
+  $('#stats').addEventListener('click', (e) => {
+    if (!e.target.closest('[data-browse-all]')) return;
+    e.preventDefault();
+    Object.assign(state, { q: '', section: 'all', level: '', tags: new Set(), starred: false, list: [], sort: 'az' });
+    q.value = q2.value = '';
+    render();
+    $('#browse').scrollIntoView({ behavior: 'smooth' });
+  });
   $('#freshAll').addEventListener('click', () => {
     Object.assign(state, { section: 'all', sort: 'new' });
     render();

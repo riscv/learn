@@ -526,3 +526,9 @@ mark { background: var(--gold-dim); color: inherit; border-radius: 3px; padding:
 .ghstars__star { color: var(--gold); font-size: 13px; }
 .ghstars__n { font-family: 'JetBrains Mono', monospace; font-size: 12.5px; }
 .ghstars:has(.ghstars__n:empty) .ghstars__star { display: none; }
+
+/* Hero stats are links; "Browse everything" stands out at the end. */
+.hero__stats a { color: inherit; text-decoration: none; border-bottom: 1px dashed transparent; }
+.hero__stats a:hover { color: var(--text); border-bottom-color: var(--text-3); }
+.hero__stats a.hero__all { color: var(--gold); font-weight: 600; border-bottom: 0; }
+.hero__stats a.hero__all:hover { color: var(--gold-2); text-decoration: underline; text-underline-offset: 3px; }
