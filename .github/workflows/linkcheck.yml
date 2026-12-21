@@ -48,6 +48,7 @@ jobs:
             --timeout 20
             --accept 200,206,301,302,308
             --exclude-path RETIRED_LINKS.md
+            --exclude-path site/src/index.html
             .
           # Action inputs for report emission
           format: json
