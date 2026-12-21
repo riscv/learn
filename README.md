@@ -271,11 +271,11 @@ Explore open RISC-V implementations for hands-on learning.
 | **Riscado-V** | Simple RISC-V (RV32I) implementation in Verilog. | [GitHub](https://github.com/zxmarcos/riscado-v) | 2024-10-18 |
 | **Risco-5** | Multi-cycle RISC-V processor with RV32I/E[M]. | [GitHub](https://github.com/JN513/Risco-5) | 2024-10-18 |
 | **RISCV-CPU** | 6-stage pipelined RV32IM+Zicsr+Zifencei processor in SystemVerilog on Xilinx Zynq-7020 FPGA, with branch prediction (BHT/BTB/RAS), hardware multiplier/divider, UART subsystem, and full hazard handling. 263.7 CoreMark / 91.0 DMIPS at 100 MHz. | [GitHub](https://github.com/gws8820/RISCV-CPU) | 2026-03-24 |
-| **RISC-V Steel** | RV32I + Zicsr + Machine mode (now maintained as RVX). | [GitHub](https://github.com/rafaelcalcada/rvx) | 2024-10-18 |
 | **Riskow** | Toy RV32-E from scratch during livestreams; runs on low-cost FPGAs. | [GitHub](https://github.com/racerxdl/riskow) | 2024-10-18 |
 | **Rocket Chip** | SoC generator for the in-order Rocket RV64 core, written in Chisel. | [GitHub](https://github.com/chipsalliance/rocket-chip) | 2026-10-11 |
 | **RPU** | Basic RISC-V CPU in VHDL. | [GitHub](https://github.com/Domipheus/RPU) | 2024-10-18 |
 | **RSD** | RISC-V out-of-order superscalar processor. | [GitHub](https://github.com/rsd-devel/rsd) | 2024-10-18 |
+| **RVX** | RV32I + Zicsr + Machine mode. | [GitHub](https://github.com/rafaelcalcada/rvx) | 2024-10-18 |
 | **SARV** | synthesizable in-order RV32 Verilog core | [GitHub](https://github.com/Sarst04/SARV) | 2026-07-30 |
 | **SERV** | The SErial RISC-V CPU. | [GitHub](https://github.com/olofk/serv) | 2024-10-18 |
 | **SGDH-RVSoC** | Tiny 32-bit RISC-V rv32acim CPU capable of running Linux on FPGA and in simulation. | [GitHub](https://github.com/semisgdh/SGDH-RVSoC) | 2025-10-08 |
