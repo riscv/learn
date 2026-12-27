@@ -173,7 +173,6 @@ The specifications beyond the ISA manual that software and hardware developers r
 | **ELF psABI** | Calling convention, register usage, data layout and ELF format: what compilers, linkers and loaders agree on. | [docs.riscv.org](https://docs.riscv.org/reference/abi/) |
 | **IOMMU** | Address translation and protection for devices doing DMA. | [docs.riscv.org](https://docs.riscv.org/reference/iommu/) |
 | **Platform-Level Interrupt Controller (PLIC)** | The classic external interrupt controller found on most RISC-V boards. | [docs.riscv.org](https://docs.riscv.org/reference/plic/) |
-| **RISC-V Instruction Set Reference Card** | Interactive web reference card covering RV32I/RV64I base instructions, standard extensions, registers, and calling conventions. | [Reference Card](https://riscvlinux.com/riscv-card) |
 | **Semihosting** | How code on a target uses the debugger host for I/O, which is handy on bare metal. | [docs.riscv.org](https://docs.riscv.org/reference/semihosting/) |
 | **Supervisor Binary Interface (SBI)** | The interface between an OS kernel and machine-mode firmware such as OpenSBI. | [docs.riscv.org](https://docs.riscv.org/reference/sbi/) |
 | **Vector C Intrinsics** | The C intrinsics for programming the Vector extension directly. | [docs.riscv.org](https://docs.riscv.org/reference/vector-c-intrinsics/) |
@@ -205,6 +204,7 @@ Tools to enhance understanding or visualize the RISC-V ISA.
 | **Risco-5S** | Julio Nunes Avelar | RISC-V simulator with RV32IM, built during a few days off. | [GitHub](https://github.com/JN513/Risco-5S) | 2023-11-04 |
 | **RISC-V ALE** | Antonio Guimarães | RISC-V Assembly Learning Environment. | [Website](https://riscv-programming.org/ale/) | 2024-10-18 |
 | **RISC-V Instruction Encoder/Decoder** | LupLab | Online tool for encoding/decoding RISC-V instructions. | [Website](https://luplab.gitlab.io/rvcodecjs/) | 2023-12-20 |
+| **RISC-V Instruction Set Reference Card** | RISC-V Linux Review | Interactive reference card for RV32I/RV64I: look up instructions by mnemonic or opcode, with formats and ABI register names, plus a printable PDF. | [Reference Card](https://riscvlinux.com/riscv-card) | 2026-12-25 |
 | **RVV Intrinsics Viewer** | dzaima | Documentation for RISC-V vector extension intrinsics. | [Website](https://dzaima.github.io/intrinsics-viewer/) | 2023-12-20 |
 | **Sliderule RV32GC Cheatsheet** | Simone Shawn Cazzaniga, Jayaraj J, Siyu Chen | Web-based RV32GC ISA interactive visualization, with encoding and decoding utilities. | [GitHub](https://github.com/magiwanders/isa_sliderule_cheatsheets) | 2026-11-03 |
 | **Spike** | RISC-V International | The reference RISC-V ISA simulator, used to check implementations and to try new extensions. | [GitHub](https://github.com/riscv-software-src/riscv-isa-sim) | 2026-10-11 |
@@ -229,7 +229,7 @@ Toolchains, operating systems and projects for building and running software on 
 | **LLVM RISC-V User Guide** | LLVM project | Which extensions and profiles Clang and LLVM support, and how to target them. | [Documentation](https://llvm.org/docs/RISCVUsage.html) | 2026-10-11 |
 | **Open Nexus OS** | Jenning Schäfer | A research OS in Rust for RV64 to study how a capability-based microkernel, userspace drivers and a desktop fit together; runs on QEMU virt, with early Banana Pi BPI-F3 support. | [GitHub](https://github.com/open-nexus-OS/open-nexus-OS) · [Website](https://open-nexus-os.io/) | 2026-10-15 |
 | **RISC-V GNU Toolchain** | RISC-V collaboration | Build GCC, binutils, glibc/newlib and GDB cross-compilers for RISC-V. | [GitHub](https://github.com/riscv-collab/riscv-gnu-toolchain) | 2026-10-11 |
-| **RISC-V Hardware Catalog & Linux Readiness** | RISC-V Linux Review | Searchable RISC-V SoC and development board catalog with reproducible Linux boot readiness reports and specifications. | [Catalog](https://riscvlinux.com/hardware) · [Readiness](https://riscvlinux.com/readiness) | 2026-12-25 |
+| **RISC-V Hardware Catalog** | RISC-V Linux Review | Searchable catalog of RISC-V boards, SoCs and CPU cores with sourced specifications, and an early pilot of reproducible Linux readiness reports. | [Catalog](https://riscvlinux.com/hardware) · [Linux readiness pilot](https://riscvlinux.com/readiness) | 2026-12-25 |
 | **RISC-V Software Ecosystem Dashboard** | RISC-V International | Where RISC-V support stands across key open-source projects. | [Dashboard](https://riscv.github.io/adm-riscv-software-ecosystem/) | 2026-10-11 |
 | **RISE Project** | RISE | Industry project accelerating RISC-V support in compilers, kernels, runtimes and distributions. | [Website](https://riseproject.dev/) | 2026-10-11 |
 | **Ubuntu for RISC-V** | Canonical | Ubuntu images for RISC-V boards and QEMU. | [Download](https://ubuntu.com/download/risc-v) | 2026-10-11 |
