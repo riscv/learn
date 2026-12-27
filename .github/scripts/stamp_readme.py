@@ -25,10 +25,12 @@ def load_lychee_counts(path: pathlib.Path):
         ok = int(data.get("successful", 0))
         redirected = int(data.get("redirects", 0))
         excludes = int(data.get("excludes", 0))
-        # Everything that isn't a success, redirect, or exclude is a failure
-        # (errors + timeouts + unknown + unsupported).
-        broken = max(total - ok - redirected - excludes, int(data.get("errors", 0)))
-        return total - excludes, ok, redirected, broken
+        # Broken means lychee could not reach the link: errors, timeouts and
+        # unknown. "unsupported" links (mailto: and other non-web schemes) are
+        # not checked by lychee, so they are skipped like excludes.
+        unsupported = int(data.get("unsupported", 0))
+        broken = int(data.get("errors", 0)) + int(data.get("timeouts", 0)) + int(data.get("unknown", 0))
+        return total - excludes - unsupported, ok, redirected, broken
 
     links = []
     if isinstance(data, dict) and "links" in data:
