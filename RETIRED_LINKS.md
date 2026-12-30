@@ -4,7 +4,7 @@ Resources that used to be listed in the [README](README.md) but whose links no l
 
 The link checker skips this file.
 
-When the nightly link check reports a broken link and no replacement can be found, move its row here: keep the original columns and add the date it was retired (YYYY-MM-DD) and why.
+When the weekly link check reports a broken link and no replacement can be found, move its row here: keep the original columns and add the date it was retired (YYYY-MM-DD) and why.
 
 | Resource | Section | Original Link | Date Added | Date Retired | Reason |
 |---|---|---|---|---|---|
